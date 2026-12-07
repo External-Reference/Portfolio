@@ -3479,6 +3479,10 @@ window.ERFOTO = {
 },
 "interior/presentedby-x-level-shoes": {
 "f": [
+{
+"v": "foto/03_interior/60_presentedby-x-level-shoes/00_video.mp4?v=0c18ef51",
+"p": "foto/03_interior/60_presentedby-x-level-shoes/00_video.poster.webp?v=d9764b3e"
+},
 "foto/03_interior/60_presentedby-x-level-shoes/01.webp?v=e61e4022",
 "foto/03_interior/60_presentedby-x-level-shoes/02.webp?v=d4f4abd6",
 "foto/03_interior/60_presentedby-x-level-shoes/03.webp?v=390814fc",
