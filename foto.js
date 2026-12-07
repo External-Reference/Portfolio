@@ -1469,8 +1469,8 @@ window.ERFOTO = {
 "interior/ham-on-wheels": {
 "f": [
 "foto/03_interior/07_ham-on-wheels/01.webp?v=ee4e7d49",
-"foto/03_interior/07_ham-on-wheels/02.webp?v=eef5d0a7",
 "foto/03_interior/07_ham-on-wheels/002.webp?v=8e9bd001",
+"foto/03_interior/07_ham-on-wheels/02.webp?v=eef5d0a7",
 "foto/03_interior/07_ham-on-wheels/03.webp?v=ceb742d6",
 "foto/03_interior/07_ham-on-wheels/046i.webp?v=d06676d6"
 ],
@@ -2058,19 +2058,192 @@ window.ERFOTO = {
 ],
 "t": "miniature/03_interior/21_wow-concept-store.webp?v=abffdf34"
 },
+"interior/presentedby-x-crep-protect": {
+"f": [
+"foto/03_interior/22_presentedby-x-crep-protect/01.webp?v=96fde1c3",
+"foto/03_interior/22_presentedby-x-crep-protect/02.webp?v=454242da",
+"foto/03_interior/22_presentedby-x-crep-protect/03.webp?v=494587ab",
+"foto/03_interior/22_presentedby-x-crep-protect/04.webp?v=9bba72b4",
+"foto/03_interior/22_presentedby-x-crep-protect/05.webp?v=dee5a711",
+"foto/03_interior/22_presentedby-x-crep-protect/06.webp?v=869a0952",
+"foto/03_interior/22_presentedby-x-crep-protect/07.webp?v=6900ec90",
+"foto/03_interior/22_presentedby-x-crep-protect/08.webp?v=565317f8",
+"foto/03_interior/22_presentedby-x-crep-protect/09.webp?v=ebbd46b6",
+"foto/03_interior/22_presentedby-x-crep-protect/10.webp?v=f7c045a1",
+"foto/03_interior/22_presentedby-x-crep-protect/11.webp?v=5b4d3093",
+"foto/03_interior/22_presentedby-x-crep-protect/12.webp?v=20939960"
+],
+"x": {
+"title": "PresentedBy X Crep Protect",
+"place": "London, UK, 2017",
+"sub": "Retail",
+"tags": [],
+"meta": [
+[
+"Location",
+"London, UK"
+],
+[
+"Typology",
+"Retail"
+],
+[
+"Area",
+"200 m²"
+],
+[
+"Client",
+"Crep Protect"
+],
+[
+"Status",
+"Built"
+],
+[
+"Award",
+"2A Continental Architectural Awards for Asia & Europe 2018 – Interior Architecture, First Place"
+]
+],
+"body": "<p>Commissioned by the sneaker care brand Crep Protect, the London store responds to the sneaker movement, where technology, fashion, sport, urban culture and design meet, and where sneakers have shaped hip-hop and street sports such as skateboarding. The space is organised in two areas.</p><p>The Presentedby store sells limited-edition, rare and exclusive collectables and draws on three elements of British urban culture: skate parks, which shape the floor; brick, laid diagonally to form undulating walls; and neon signs, recalled by the installation suspended from the ceiling. The sneakers sit on a wall of timber bricks above a soft grey platform, while 3D-mapping technology, recycled components and the care process itself express the brand's urban identity.</p><p>The Crep Protect area is a high-tech space for professional sneaker care, packaging and customisation. On the 'thrones', a seating landscape of timber cubes with three raised seats, customers receive the full care treatment. At the counter, one side is dedicated to customisation; the other hosts the 'sneaker laundry', where pairs are dropped off for cleaning and later collected from glazed lockers served by a conveyor belt. Above it all hangs the '3D mapping kick', a 2.6-metre-wide Air Max onto which animations project the most celebrated Nike Air Max models.</p>"
+},
+"t": "miniature/03_interior/22_presentedby-x-crep-protect.webp?v=44d206b2"
+},
+"interior/presentedby-x-harvey-nichols-london": {
+"f": [
+{
+"v": "foto/03_interior/23_presentedby-x-harvey-nichols-london/00_video.mp4?v=24ab6084",
+"p": "foto/03_interior/23_presentedby-x-harvey-nichols-london/00_video.poster.webp?v=b8b86836"
+},
+"foto/03_interior/23_presentedby-x-harvey-nichols-london/01.webp?v=d9c99ddb",
+"foto/03_interior/23_presentedby-x-harvey-nichols-london/02.webp?v=65d7a02f",
+"foto/03_interior/23_presentedby-x-harvey-nichols-london/03.webp?v=45e87670",
+"foto/03_interior/23_presentedby-x-harvey-nichols-london/04.webp?v=7139b2cc",
+"foto/03_interior/23_presentedby-x-harvey-nichols-london/05.webp?v=4be92673"
+],
+"x": {
+"title": "PresentedBy X Harvey Nichols London",
+"place": "London, UK, 2019",
+"sub": "Retail",
+"tags": [],
+"meta": [
+[
+"Location",
+"London, UK"
+],
+[
+"Typology",
+"Retail"
+],
+[
+"Area",
+"100 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>For the concession launch of the Presented by brand at the Harvey Nichols department stores across the UK, we sought to maintain and further develop the characteristic brand identity created years earlier in our first collaboration with them, for their flagship store in London. The brick waves created for the first Presented by store have become an integral part of the brand’s identity and image, but for this collaboration with Harvey Nichols we had to take the idea much further.</p><p>The new programmable Techno Brick Wave represents the leap the brand has made over the years to become one of the country’s references in sneaker and urban hype culture. The programmable wall maintains the brand’s signature image while allowing it to renew itself constantly, simply by updating the visual content displayed on the wall, keeping the fresh feel that has come to represent it.</p><p>The fitting, originally created for the Harvey Nichols flagship store in Knightsbridge, had to allow rapid replication for the brand’s expansion across multiple Harvey Nichols stores in the UK. Even though each brick is a unique piece, algorithmic design combined with industrial laser cutting and a bespoke joining mechanism allows the fitting to be adapted to different stores throughout the UK, going from the design stage to being assembled and working in less than a month.</p>"
+},
+"t": "miniature/03_interior/23_presentedby-x-harvey-nichols-london.webp?v=3cf42754"
+},
+"interior/presentedby-x-le-bon-marche": {
+"f": [
+"foto/03_interior/24_presentedby-x-le-bon-marche/01.webp?v=16b16f9b",
+"foto/03_interior/24_presentedby-x-le-bon-marche/02.webp?v=96a8ee8f",
+"foto/03_interior/24_presentedby-x-le-bon-marche/03.webp?v=b491208f",
+"foto/03_interior/24_presentedby-x-le-bon-marche/04.webp?v=d1c8de7d",
+"foto/03_interior/24_presentedby-x-le-bon-marche/05.webp?v=ed037186",
+"foto/03_interior/24_presentedby-x-le-bon-marche/06.webp?v=eb9285fb"
+],
+"x": {
+"title": "PresentedBy X Le Bon Marché",
+"place": "Paris, France, 2020",
+"sub": "Retail",
+"tags": [],
+"meta": [
+[
+"Location",
+"Le Bon Marché, Paris, France"
+],
+[
+"Typology",
+"Retail"
+],
+[
+"Client",
+"Presentedby"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>For the design of Presentedby at Le Bon Marché, External Reference drew inspiration from the Art Déco building where it is located, in particular from the square patterns of the historic glass canopies and from the iconic escalator. In the project, the square patterns become three-dimensional, arranging the trainers diagonally along two walls.</p><p>The volumetric matrix, fabricated in 3D-milled ash plywood, generates a wavy texture that reveals the layered structure of the wood. The square blocks are framed by brass lines and arranged to optimise the visual perception of the products. This geometric system of wooden blocks establishes a meaningful connection between tradition and future, craftsmanship and digital fabrication, Le Bon Marché and Presentedby.</p>"
+},
+"t": "miniature/03_interior/24_presentedby-x-le-bon-marche.webp?v=a05c3484"
+},
+"interior/presentedby-x-level-shoes": {
+"f": [
+{
+"v": "foto/03_interior/25_presentedby-x-level-shoes/00_video.mp4?v=0c18ef51",
+"p": "foto/03_interior/25_presentedby-x-level-shoes/00_video.poster.webp?v=d9764b3e"
+},
+"foto/03_interior/25_presentedby-x-level-shoes/01.webp?v=e61e4022",
+"foto/03_interior/25_presentedby-x-level-shoes/02.webp?v=d4f4abd6",
+"foto/03_interior/25_presentedby-x-level-shoes/03.webp?v=390814fc",
+"foto/03_interior/25_presentedby-x-level-shoes/04.webp?v=c2fc2286",
+"foto/03_interior/25_presentedby-x-level-shoes/05.webp?v=f3966ff5",
+"foto/03_interior/25_presentedby-x-level-shoes/06.webp?v=749bac93",
+"foto/03_interior/25_presentedby-x-level-shoes/07.webp?v=a0303aed",
+"foto/03_interior/25_presentedby-x-level-shoes/08.webp?v=d7731856",
+"foto/03_interior/25_presentedby-x-level-shoes/09.webp?v=c6346180",
+"foto/03_interior/25_presentedby-x-level-shoes/10.webp?v=a3c6544f"
+],
+"x": {
+"title": "PresentedBy X Level Shoes",
+"place": "Dubai, UAE, 2020",
+"sub": "Retail",
+"tags": [],
+"meta": [
+[
+"Location",
+"Level Shoes, The Dubai Mall, Dubai, UAE"
+],
+[
+"Typology",
+"Experiential Retail"
+],
+[
+"Area",
+"150 m²"
+],
+[
+"Client",
+"Presentedby"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>Presentedby occupies the ground floor of Level Shoes at The Dubai Mall, the world's largest luxury footwear store. A double funnel-shaped entrance, clad in screens carrying projected imagery, draws visitors in and opens the immersive experience from the threshold.</p><p>Interactive projections on the floor respond to foot traffic, making the space more playful. The 3D-printed lattice walls, with their sinuous shapes, take their cue from the technologies and parametric tools that fashion brands now use to produce sneakers. As in every Presentedby store, the trainers are displayed diagonally, so that each collection can be read from several points of view. The walls also host programmable projections that can be switched on and off as needed.</p>"
+},
+"t": "miniature/03_interior/25_presentedby-x-level-shoes.webp?v=fa74b7c3"
+},
 "interior/presentedby-x-doha-design-district": {
 "f": [
 {
-"v": "foto/03_interior/22_presentedby-x-doha-design-district/00_video.mp4?v=daadd5f8",
-"p": "foto/03_interior/22_presentedby-x-doha-design-district/00_video.poster.webp?v=e1bb381c"
+"v": "foto/03_interior/26_presentedby-x-doha-design-district/00_video.mp4?v=daadd5f8",
+"p": "foto/03_interior/26_presentedby-x-doha-design-district/00_video.poster.webp?v=e1bb381c"
 },
-"foto/03_interior/22_presentedby-x-doha-design-district/01.webp?v=df7cc8e6",
-"foto/03_interior/22_presentedby-x-doha-design-district/1.webp?v=fdc5e369",
-"foto/03_interior/22_presentedby-x-doha-design-district/02.webp?v=e351f956",
-"foto/03_interior/22_presentedby-x-doha-design-district/2.webp?v=88954a9e",
-"foto/03_interior/22_presentedby-x-doha-design-district/03.webp?v=78924f52",
-"foto/03_interior/22_presentedby-x-doha-design-district/04.webp?v=ab97eb93",
-"foto/03_interior/22_presentedby-x-doha-design-district/10.webp?v=9c6dd30c"
+"foto/03_interior/26_presentedby-x-doha-design-district/1.webp?v=fdc5e369",
+"foto/03_interior/26_presentedby-x-doha-design-district/01.webp?v=df7cc8e6",
+"foto/03_interior/26_presentedby-x-doha-design-district/02.webp?v=e351f956",
+"foto/03_interior/26_presentedby-x-doha-design-district/2.webp?v=88954a9e",
+"foto/03_interior/26_presentedby-x-doha-design-district/03.webp?v=78924f52",
+"foto/03_interior/26_presentedby-x-doha-design-district/04.webp?v=ab97eb93",
+"foto/03_interior/26_presentedby-x-doha-design-district/10.webp?v=9c6dd30c"
 ],
 "x": {
 "title": "PresentedBy X Doha Design District",
@@ -2098,28 +2271,28 @@ window.ERFOTO = {
 "body": "<p>Presentedby Doha redefines sneaker retail through an immersive environment inspired by Qatar’s dunes and urban streetwear culture. Dynamic LED screens, algorithmic metal forms, interactive lighting, and holographic displays create a constantly evolving experience. The flagship blends technology, digital art, and customization, transforming shopping into a personalized journey for sneaker and streetwear enthusiasts.</p><p>The experience starts before entering, as the façade becomes a digital landscape that captures attention and supports content creation. Inspired by Qatar’s shifting sand dunes, the interior works like an exhibition space showcasing rare trainers, collaborations, and collector pieces. Algorithmically cut metal blades wrap the space, forming a fluid tech landscape where products appear embedded in motion. Light, mapping, and responsive surfaces create a changing atmosphere, while a dedicated immersive room uses holographic fans to present selected sneakers as coveted icons.</p>"
 },
 "c": [
-"foto/03_interior/22_presentedby-x-doha-design-district/construction/01.webp?v=c8c5ac44",
-"foto/03_interior/22_presentedby-x-doha-design-district/construction/02.webp?v=a5c0c93e",
-"foto/03_interior/22_presentedby-x-doha-design-district/construction/03.webp?v=c6a1f719",
-"foto/03_interior/22_presentedby-x-doha-design-district/construction/04.webp?v=4885d04e",
-"foto/03_interior/22_presentedby-x-doha-design-district/construction/05.webp?v=444af556",
-"foto/03_interior/22_presentedby-x-doha-design-district/construction/06.webp?v=4e1ea11f"
+"foto/03_interior/26_presentedby-x-doha-design-district/construction/01.webp?v=c8c5ac44",
+"foto/03_interior/26_presentedby-x-doha-design-district/construction/02.webp?v=a5c0c93e",
+"foto/03_interior/26_presentedby-x-doha-design-district/construction/03.webp?v=c6a1f719",
+"foto/03_interior/26_presentedby-x-doha-design-district/construction/04.webp?v=4885d04e",
+"foto/03_interior/26_presentedby-x-doha-design-district/construction/05.webp?v=444af556",
+"foto/03_interior/26_presentedby-x-doha-design-district/construction/06.webp?v=4e1ea11f"
 ],
-"t": "miniature/03_interior/22_presentedby-x-doha-design-district.webp?v=3e5ffee4"
+"t": "miniature/03_interior/26_presentedby-x-doha-design-district.webp?v=d59984ba"
 },
 "interior/presentedby-x-riyadh": {
 "f": [
 {
-"v": "foto/03_interior/23_presentedby-x-riyadh/00_video.mp4?v=5358b473",
-"p": "foto/03_interior/23_presentedby-x-riyadh/00_video.poster.webp?v=af7ad643"
+"v": "foto/03_interior/27_presentedby-x-riyadh/00_video.mp4?v=5358b473",
+"p": "foto/03_interior/27_presentedby-x-riyadh/00_video.poster.webp?v=af7ad643"
 },
-"foto/03_interior/23_presentedby-x-riyadh/01.webp?v=0b57420e",
-"foto/03_interior/23_presentedby-x-riyadh/02.webp?v=e011c928",
-"foto/03_interior/23_presentedby-x-riyadh/03.webp?v=dd5dc878",
-"foto/03_interior/23_presentedby-x-riyadh/04.webp?v=ec3fd7ca",
-"foto/03_interior/23_presentedby-x-riyadh/DSC00221.webp?v=fda97d84",
-"foto/03_interior/23_presentedby-x-riyadh/DSC00227-2.webp?v=001445cd",
-"foto/03_interior/23_presentedby-x-riyadh/DSC00293.webp?v=334558eb"
+"foto/03_interior/27_presentedby-x-riyadh/01.webp?v=0b57420e",
+"foto/03_interior/27_presentedby-x-riyadh/02.webp?v=e011c928",
+"foto/03_interior/27_presentedby-x-riyadh/03.webp?v=dd5dc878",
+"foto/03_interior/27_presentedby-x-riyadh/04.webp?v=ec3fd7ca",
+"foto/03_interior/27_presentedby-x-riyadh/DSC00221.webp?v=fda97d84",
+"foto/03_interior/27_presentedby-x-riyadh/DSC00227-2.webp?v=001445cd",
+"foto/03_interior/27_presentedby-x-riyadh/DSC00293.webp?v=334558eb"
 ],
 "x": {
 "title": "PresentedBy X Riyadh",
@@ -2151,1127 +2324,22 @@ window.ERFOTO = {
 "body": "<p>Inspired by desert oases, the store explores the physical and symbolic presence of water. You enter through a programmable water curtain before reaching a space shaped by flowing forms and cascading displays. 3D-printed walls, digital waterfalls, and interactive projections create an immersive environment where technology, sound, and movement transform the retail experience.</p><p>At the centre of the store, a bespoke water printer turns digital images into animated sculptures made from falling water, refreshing the atmosphere while creating a strong visual focus. Along the sides, product displays reinterpret cascades frozen in time, forming sculptural walls made with PLA and CO₂-capturing PureTech material. Pebble flooring strengthens the link with the oasis concept, while projected water reacts to each step. A mirrored corridor leads to a private VIP lounge, where screens and a reflective ceiling surround clients with liquid imagery for a more intimate experience.</p>"
 },
 "c": [
-"foto/03_interior/23_presentedby-x-riyadh/construction/01.webp?v=95222556",
-"foto/03_interior/23_presentedby-x-riyadh/construction/02.webp?v=d05db040",
-"foto/03_interior/23_presentedby-x-riyadh/construction/03.webp?v=a0f79e33",
-"foto/03_interior/23_presentedby-x-riyadh/construction/04.webp?v=6aa38920",
-"foto/03_interior/23_presentedby-x-riyadh/construction/05.webp?v=03de439f"
-],
-"t": "miniature/03_interior/23_presentedby-x-riyadh.webp?v=d33b36a8"
-},
-"interior/deportienda": {
-"f": [
-"foto/03_interior/24_deportienda/01.webp?v=19ec806d",
-"foto/03_interior/24_deportienda/02.webp?v=07e6fdf4",
-"foto/03_interior/24_deportienda/03.webp?v=536b4416",
-"foto/03_interior/24_deportienda/04.webp?v=933ec48e"
-],
-"x": {
-"title": "Deportienda",
-"place": "Abanca-Riazor Stadium, A Coruña, Spain, 2026",
-"sub": "Retail",
-"tags": [],
-"meta": [
-[
-"Location",
-"Abanca-Riazor Stadium, A Coruña, Spain"
-],
-[
-"Typology",
-"Retail"
-],
-[
-"Area",
-"250 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>Deportienda at Abanca-Riazor Stadium transforms the official RC Deportivo de La Coruña store into an immersive retail space shaped by the energy of the club’s fans and the Atlantic landscape of A Coruña. A sculptural wave runs through the 250 m² interior, creating a continuous spatial experience that connects the “Onda Branca” with the movement and force of the ocean. The design treats the wave as both architecture and identity.</p><p>Made of 155 modules in recyclable PETG and produced through largeformat robotic 3D printing, the installation becomes the central element of the store, combining digital fabrication, sports culture, and local references. Modular furniture allows the space to adapt to different product categories, matchday crowds, seasonal activations, and changing retail configurations.</p><p>PureTech coatings help capture airborne pollutants and improve indoor air quality, while an artificial intelligence system developed by Noumena uses anonymous computer-vision data to analyze visitor flows, behaviors, and areas of interest, continuously optimizing the spatial and commercial experience. The result is a living retail environment that connects the identity of Deportivo, its supporters, and the city through material innovation, data, and Sustainability and technology are the Atlantic landscape. embedded into the architecture.</p>"
-},
-"t": "miniature/03_interior/24_deportienda.webp?v=1bc80d81"
-},
-"interior/bar-a-store": {
-"f": [
-"foto/03_interior/25_bar-a-store/01.webp?v=a46020d1",
-"foto/03_interior/25_bar-a-store/02.webp?v=933540e6",
-"foto/03_interior/25_bar-a-store/03.webp?v=e122c16a"
-],
-"x": {
-"title": "Barça Store",
-"place": "Camp Nou, Barcelona, Spain, 2023",
-"sub": "Retail",
-"tags": [],
-"meta": [
-[
-"Location",
-"Camp Nou, Barcelona, Spain"
-],
-[
-"Typology",
-"Experiential Retail"
-],
-[
-"Area",
-"1650 m2"
-],
-[
-"Status",
-"Under construction"
-]
-],
-"body": "<p>Espai Botiga Barça at Camp Nou adapts to the rhythm of the stadium, operating in peak mode on match days to manage large crowds and maximize activity, and in off-peak mode to offer a more relaxed shopping experience. The store guides fans through an immersive journey inspired by a player’s match day, moving from training and the locker room to the anticipation of the stadium and a final celebration of FC Barcelona’s victories.</p><p>Each zone translates a moment of the match into a retail setting, allowing visitors to feel closer to the team’s rituals and emotions. The training area introduces the club’s effort and values, while the locker room creates a sense of preparation and belonging. The warm-up section builds tension before the stadium area recreates the energy of the crowd and the intensity of the game. The final celebration space turns iconic victories into a shared memory, connecting fans with FC Barcelona through movement, storytelling, and product discovery.</p>"
-},
-"t": "miniature/03_interior/25_bar-a-store.webp?v=8cf9b97d"
-},
-"interior/24-kilates-the-vault": {
-"f": [
-{
-"v": "foto/03_interior/26_24-kilates-the-vault/00_video.mp4?v=11a2aab5",
-"p": "foto/03_interior/26_24-kilates-the-vault/00_video.poster.webp?v=8fb1a1dd"
-},
-"foto/03_interior/26_24-kilates-the-vault/01.webp?v=4dd6d97b",
-"foto/03_interior/26_24-kilates-the-vault/02.webp?v=61edf49d",
-"foto/03_interior/26_24-kilates-the-vault/03.webp?v=f1d186ea",
-"foto/03_interior/26_24-kilates-the-vault/IMG_0858-min.webp?v=828e6038",
-"foto/03_interior/26_24-kilates-the-vault/IMG_0860-min.webp?v=590a1ae6"
-],
-"x": {
-"title": "24 Kilates - The Vault",
-"place": "Bangkok, Thailand, 2015",
-"sub": "Retail",
-"tags": [],
-"meta": [
-[
-"Location",
-"Bangkok, Thailand"
-],
-[
-"Typology",
-"Experiential Retail"
-],
-[
-"Area",
-"250 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>24 Kilates Bangkok transforms sneaker retail into an exclusive, emotionally engaging experience inspired by a luxury treasury. Vault-like interiors, safes, and concealed lockers create mystery and anticipation, encouraging discovery. The store enhances the allure of special-edition footwear from brands like Nike, Adidas, and Puma, strengthening the connection between customers, products, and brand identity.</p><p>The interior is organized through two contrasting atmospheres. A golden showroom, linked to the brand’s name, presents the products as precious objects within a secure and refined setting. From there, customers move into a darker area designed for trying on selected sneakers and hosting music events or DJ sessions. The use of gold and black reinforces the sense of luxury, secrecy, and access, turning each visit into a ritual of selection and reveal. The store builds desire through a controlled journey where products remain partly concealed until the customer actively discovers them.</p>"
-},
-"t": "miniature/03_interior/26_24-kilates-the-vault.webp?v=36884e12"
-},
-"interior/24-kilates-the-clockwork": {
-"f": [
-{
-"v": "foto/03_interior/27_24-kilates-the-clockwork/00_video.mp4?v=698f9984",
-"p": "foto/03_interior/27_24-kilates-the-clockwork/00_video.poster.webp?v=9abffd3e"
-},
-"foto/03_interior/27_24-kilates-the-clockwork/01.webp?v=474a9637",
-"foto/03_interior/27_24-kilates-the-clockwork/02.webp?v=b8046c3e",
-"foto/03_interior/27_24-kilates-the-clockwork/03.webp?v=767e1b0a",
-"foto/03_interior/27_24-kilates-the-clockwork/04.webp?v=f0064662",
-"foto/03_interior/27_24-kilates-the-clockwork/05.webp?v=4afbb932",
-"foto/03_interior/27_24-kilates-the-clockwork/06.webp?v=12b5ac15"
-],
-"x": {
-"title": "24 Kilates - The Clockwork",
-"place": "Bangkok, Thailand, 2019",
-"sub": "Retail",
-"tags": [],
-"meta": [
-[
-"Location",
-"Bangkok, Thailand"
-],
-[
-"Typology",
-"Experiential Retail"
-],
-[
-"Area",
-"1500 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>The Clockwork, a four-story flagship store in Bangkok’s vibrant Thonglor district, is a bold expression of luxury, complexity, and precision. Designed as a colossal robotic mechanism, it showcases limited-edition sneakers and apparel through meticulously crafted spaces. The design mirrors the intricacy of watch gears, enhanced with 24-carat gold accents and a striking facade. A large transparent screen, resembling a watch case or vault door, projects brand content, blending innovation with visual impact.</p><p>The ground floor pulses with energy, featuring sneaker displays and a live DJ, while upper levels house clothing and exhibitions. The store’s mechanical aesthetic and hybrid elements create a dynamic and immersive experience.</p><p>At External Reference, we embrace challenges with passion and discipline, crafting innovative designs that redefine architectural boundaries, as exemplified by The Clockwork.</p>"
-},
-"t": "miniature/03_interior/27_24-kilates-the-clockwork.webp?v=8252727a"
-},
-"interior/24-kilates-the-mine": {
-"f": [
-{
-"v": "foto/03_interior/28_24-kilates-the-mine/00_video.mp4?v=817ea34e",
-"p": "foto/03_interior/28_24-kilates-the-mine/00_video.poster.webp?v=5e45023f"
-},
-"foto/03_interior/28_24-kilates-the-mine/01.webp?v=f152d4f2",
-"foto/03_interior/28_24-kilates-the-mine/02.webp?v=36a0a8dd",
-"foto/03_interior/28_24-kilates-the-mine/03.webp?v=a907bea4",
-"foto/03_interior/28_24-kilates-the-mine/04.webp?v=6a60af57",
-"foto/03_interior/28_24-kilates-the-mine/05.webp?v=437a103c",
-"foto/03_interior/28_24-kilates-the-mine/06.webp?v=82b29b4b",
-"foto/03_interior/28_24-kilates-the-mine/07.webp?v=f791aff7",
-"foto/03_interior/28_24-kilates-the-mine/08.webp?v=ef8f1362",
-"foto/03_interior/28_24-kilates-the-mine/09.webp?v=e56f3d4f",
-"foto/03_interior/28_24-kilates-the-mine/10.webp?v=fdd76294"
-],
-"x": {
-"title": "24 Kilates - The Mine",
-"place": "Bangkok, Thailand, 2018",
-"sub": "Retail",
-"tags": [],
-"meta": [
-[
-"Location",
-"Bangkok, Thailand"
-],
-[
-"Typology",
-"Experiential Retail"
-],
-[
-"Area",
-"150 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>24-carat gold is what represents the brand’s essence and identity. Their first Asian concept store 24K The Vault, is characterized as an exclusive golden treasury filled with safes and safety boxes that invite the customer to discover products that are showcased as unique and valuable treasures. Every treasure must be extracted from somewhere so this time around it was time to go back to the roots.</p><p>24K The Mine is an experience of descending deep into the mines where these treasures are unearthed and produced. Deep in the bowels of the gold mine, the customer can hunt and discover unique custom products the same way a miner would for precious gold and gems. Nestled between the raw gold, the shafts, and the mine carts, the customer can shop and explore the unique selection embedded inside.</p>"
-},
-"t": "miniature/03_interior/28_24-kilates-the-mine.webp?v=e90fe3fe"
-},
-"interior/la-monumental": {
-"f": [
-"foto/03_interior/29_la-monumental/01.webp?v=c66b1c8e",
-"foto/03_interior/29_la-monumental/02.webp?v=6ac24a72",
-"foto/03_interior/29_la-monumental/03.webp?v=0d59d22f"
-],
-"x": {
-"title": "La Monumental",
-"place": "Barcelona, Spain, 2020",
-"sub": "Retail",
-"tags": [],
-"meta": [
-[
-"Location",
-"Barcelona, Spain"
-],
-[
-"Typology",
-"Cultual & Retail Center Masterplan"
-],
-[
-"Area",
-"22 000 m2"
-],
-[
-"Status",
-"Concept design proposal"
-]
-],
-"body": "<p>The Monumental building project transforms a former bull arena into a vibrant cultural center and shopping complex, blending historical preservation with innovative design. The original structure is preserved, maintaining its historical integrity, while a modern architectural element is suspended within the arena, creating a striking focal point. This new structure houses exhibition spaces celebrating the arena’s history and commercial areas offering a unique shopping experience.</p><p>At the arena’s base, a covered green area adds an inviting touch, enhancing the venue’s charm. The space between the new and old structures accommodates temporary commercial zones, providing opportunities for showcasing emerging brands and leveraging the arena’s distinctive layout. This project masterfully balances the old and new, creating a destination that honors its historical roots while embracing modern possibilities for cultural and commercial engagement.</p>"
-},
-"t": "miniature/03_interior/29_la-monumental.webp?v=59c25c56"
-},
-"interior/ducati": {
-"f": [
-"foto/03_interior/30_ducati/01.webp?v=4bdb82e5",
-"foto/03_interior/30_ducati/02.webp?v=0fd2a9df",
-"foto/03_interior/30_ducati/03.webp?v=359e11cf",
-"foto/03_interior/30_ducati/04.webp?v=46cc384f"
-],
-"x": {
-"title": "Ducati",
-"place": "worldwide, 2022",
-"sub": "Retail",
-"tags": [],
-"meta": [
-[
-"Location",
-"worldwide"
-],
-[
-"Typology",
-"General Retail Concept"
-],
-[
-"Area",
-"500 m2"
-],
-[
-"Status",
-"Concept design proposal"
-]
-],
-"body": "<p>Casa Ducati embodies modern heritage, race DNA, and Italian craftsmanship in a scalable layout. Its design is structured into five key areas: The «Tunnel», inspired by aerodynamic wind galleries, showcases Ducati’s history. The «Cuore Ducati» features Italian-designed furniture and a display table, presenting a special creation like an art exhibit. The «Hall of Fame» highlights top motorcycles on modular ramps, accompanied by matching apparel and accessories.</p><p>The «Racing Corner» displays iconic MotoGP bikes, followed by best-selling models showcased on a thin red carpet. The «Ducati Wall» presents exclusive brand products. Materials and colors red, black, gray, and the Italian tricolor reflect Ducati’s identity. Casa Ducati, designed by External Reference, celebrates the brand’s legacy while creating a global showcase for its stores.</p>"
-},
-"t": "miniature/03_interior/30_ducati.webp?v=9b2e8ac1"
-},
-"interior/jane-winestore": {
-"f": [
-{
-"v": "foto/03_interior/31_jane-winestore/00_video.mp4?v=1b9f3fbd",
-"p": "foto/03_interior/31_jane-winestore/00_video.poster.webp?v=fdfa12ac"
-},
-"foto/03_interior/31_jane-winestore/01.webp?v=c2e1c977",
-"foto/03_interior/31_jane-winestore/02.webp?v=3acd42f8"
-],
-"x": {
-"title": "Jane Winestore",
-"place": "Tarragona, Spain, 2019",
-"sub": "Retail",
-"tags": [],
-"meta": [
-[
-"Location",
-"Tarragona, Spain"
-],
-[
-"Typology",
-"Retail"
-],
-[
-"Area",
-"700 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>Since 1944 Jane Group has been one of the main liquor stores in Tarragona. In 1980 they settled in a large area of 700 m2 in the KM1187 between El Vendrell and Comarruga, a place that Carmelo Zappulla, CEO of External Reference and Chu Uroz transformed in 2019 into a modern liquor store that will give a turn to this brand of trajectory.</p>"
-},
-"t": "miniature/03_interior/31_jane-winestore.webp?v=865d2f91"
-},
-"interior/undercover-brothers-offices": {
-"f": [
-"foto/03_interior/32_undercover-brothers-offices/01.webp?v=4129cadc",
-"foto/03_interior/32_undercover-brothers-offices/02.webp?v=63e4ca28",
-"foto/03_interior/32_undercover-brothers-offices/03.webp?v=2cc91796",
-"foto/03_interior/32_undercover-brothers-offices/04.webp?v=c4fa0305",
-"foto/03_interior/32_undercover-brothers-offices/05.webp?v=6c5bb759",
-"foto/03_interior/32_undercover-brothers-offices/06.webp?v=98e4004e",
-"foto/03_interior/32_undercover-brothers-offices/07.webp?v=1929691b",
-"foto/03_interior/32_undercover-brothers-offices/08.webp?v=a509fe5b",
-"foto/03_interior/32_undercover-brothers-offices/09.webp?v=10186b63",
-"foto/03_interior/32_undercover-brothers-offices/10.webp?v=198ebf0c",
-"foto/03_interior/32_undercover-brothers-offices/11.webp?v=7405cb39",
-"foto/03_interior/32_undercover-brothers-offices/12.webp?v=35720c0c"
-],
-"x": {
-"title": "Undercover Brothers Offices",
-"place": "Index Tower, Dubai, UAE, 2025",
-"sub": "Corporate",
-"tags": [],
-"meta": [
-[
-"Location",
-"Index Tower, Dubai, UAE"
-],
-[
-"Typology",
-"Office"
-],
-[
-"Area",
-"1680 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>The executive office for Undercover Brothers reimagines the workspace as a fluid sculptural environment. A continuous monochromatic interior features curved ceiling forms that integrate lighting and flow into the floor, framing a built-in digital screen. This uninterrupted spatial gesture creates a dynamic yet refined atmosphere that enhances focus and presence.</p><p>The material palette, subtle yet sophisticated, ensures a cohesive aesthetic that accentuates the play of light and form. Enclosed offices feature floor-to-ceiling glazing, maximizing views of the Dubai skyline while maintaining transparency and connectivity. Every element is crafted to balance functionality and elegance, creating a workspace that feels both contemporary and serene, embodying a sense of fluidity and precision.</p>"
-},
-"c": [
-"foto/03_interior/32_undercover-brothers-offices/construction/01.webp?v=a513aaec",
-"foto/03_interior/32_undercover-brothers-offices/construction/02.webp?v=a92675af",
-"foto/03_interior/32_undercover-brothers-offices/construction/03.webp?v=cee45fac",
-"foto/03_interior/32_undercover-brothers-offices/construction/04.webp?v=ee68b039",
-"foto/03_interior/32_undercover-brothers-offices/construction/05.webp?v=693bfa4b"
-],
-"t": "miniature/03_interior/32_undercover-brothers-offices.webp?v=cfb50d80"
-},
-"interior/casa-sayrach-principal-office": {
-"f": [
-"foto/03_interior/33_casa-sayrach-principal-office/01.webp?v=59e487ff",
-"foto/03_interior/33_casa-sayrach-principal-office/02.webp?v=f116c2d4",
-"foto/03_interior/33_casa-sayrach-principal-office/03.webp?v=1391b7a5",
-"foto/03_interior/33_casa-sayrach-principal-office/04.webp?v=74824f08",
-"foto/03_interior/33_casa-sayrach-principal-office/05.webp?v=7ff7b8aa",
-"foto/03_interior/33_casa-sayrach-principal-office/06.webp?v=75c7c528",
-"foto/03_interior/33_casa-sayrach-principal-office/07.webp?v=b7e7e91d",
-"foto/03_interior/33_casa-sayrach-principal-office/08.webp?v=4ebe6e1c",
-"foto/03_interior/33_casa-sayrach-principal-office/09.webp?v=3ee21d2f",
-"foto/03_interior/33_casa-sayrach-principal-office/10.webp?v=c1dba251",
-"foto/03_interior/33_casa-sayrach-principal-office/11.webp?v=ee5a1f1c",
-"foto/03_interior/33_casa-sayrach-principal-office/12.webp?v=d1de87e3",
-"foto/03_interior/33_casa-sayrach-principal-office/13.webp?v=7f842f93"
-],
-"x": {
-"title": "Casa Sayrach Principal Office",
-"place": "Barcelona, Spain, 2020",
-"sub": "Corporate",
-"tags": [],
-"meta": [
-[
-"Location",
-"Barcelona, Spain"
-],
-[
-"Typology",
-"Office Club"
-],
-[
-"Area",
-"360 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>Casa Sayrach, modernist icon in Barcelona designed by Manuel Sayrach in 1918, inspired the Sayrach Principal Office Club by External Reference. The project transforms the main floor into a collaborative workspace, blending organic architecture, parametric furniture, sustainability, artisanship, and advanced technology, creating a contemporary environment that celebrates creativity, innovation, history, and design.</p><p>While the renovation preserves the original structure and restores the historic fabric, it also introduces a contemporary architectural language. New elements enter into dialogue with the existing architecture, producing a careful tension between proximity and contrast. The project is an exploration of the relationship between organic forms, digital processes, and fabrication. Drawing on the study of natural structures, parametric design was used as a way of translating certain biological logics into architectural and furniture elements. The project offers a platform to leverage digital tools as a space to explore forms, material, and spatial atmosphere.</p>"
-},
-"c": [
-"foto/03_interior/33_casa-sayrach-principal-office/construction/01.webp?v=c560fec5",
-"foto/03_interior/33_casa-sayrach-principal-office/construction/02.webp?v=75b6f6e9",
-"foto/03_interior/33_casa-sayrach-principal-office/construction/03.webp?v=623bd287",
-"foto/03_interior/33_casa-sayrach-principal-office/construction/04.webp?v=de2a1b39",
-"foto/03_interior/33_casa-sayrach-principal-office/construction/05.webp?v=81a3fd2f",
-"foto/03_interior/33_casa-sayrach-principal-office/construction/06.webp?v=82ae6f2f",
-"foto/03_interior/33_casa-sayrach-principal-office/construction/07.webp?v=112fbe3d",
-"foto/03_interior/33_casa-sayrach-principal-office/construction/08.webp?v=16679128"
-],
-"t": "miniature/03_interior/33_casa-sayrach-principal-office.webp?v=e2777c82"
-},
-"interior/corporate-office-spaces-confidential": {
-"f": [],
-"x": {
-"title": "Corporate Office Spaces - Confidential",
-"sub": "Corporate",
-"tags": [],
-"meta": [],
-"place": "",
-"body": ""
-},
-"lock": {
-"s": "ZCaHnih31SOtW0J9dHp7dw==",
-"i": "9a7ixHPTV3xzfky4",
-"d": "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"
-},
-"t": "miniature/03_interior/34_corporate-office-spaces-confidential__locked.webp?v=7e4a2a20"
-},
-"interior/vicio-office": {
-"f": [
-"foto/03_interior/35_vicio-office/01.webp?v=feb7e757",
-"foto/03_interior/35_vicio-office/02.webp?v=c87bd2c5",
-"foto/03_interior/35_vicio-office/03.webp?v=3d4ccc03",
-"foto/03_interior/35_vicio-office/04.webp?v=bd7cffab",
-"foto/03_interior/35_vicio-office/05.webp?v=bd09076e",
-"foto/03_interior/35_vicio-office/06.webp?v=0a4ef832"
-],
-"x": {
-"title": "Vicio Office",
-"place": "Barcelona, Spain, 2023",
-"sub": "Corporate",
-"tags": [],
-"meta": [
-[
-"Location",
-"Barcelona, Spain"
-],
-[
-"Area",
-"1200 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>This project transforms a former theater into a bold, modern office space reflecting VICIO’s youthful energy. Designed by Carmelo Zappulla and External Reference, the workspace fosters creativity, collaboration, and spontaneity. The entrance, inspired by VICIO’s restaurants, immerses visitors in the brand’s world. A cozy café welcomes guests, leading to the dynamic Playground—an interactive hub featuring sliding elements and a DJ station.</p><p>Surrounding it, elevated work areas turn employees into «actors» within this innovative setting. Former theater statues have been reimagined, while side balconies now function as connecting corridors. Meeting rooms, management offices, and administrative spaces complete the layout. A sleek white palette, accented by VICIO’s signature red, neon lights, and bold graphics, creates a playful yet professional atmosphere, embodying the brand’s spirit.</p>"
-},
-"t": "miniature/03_interior/35_vicio-office.webp?v=0af80bd6"
-},
-"interior/fura-dels-baus-barcelona": {
-"f": [
-"foto/03_interior/36_fura-dels-baus-barcelona/01.webp?v=b1350b97",
-"foto/03_interior/36_fura-dels-baus-barcelona/02.webp?v=2d7b5676",
-"foto/03_interior/36_fura-dels-baus-barcelona/03.webp?v=a0ae32c5",
-"foto/03_interior/36_fura-dels-baus-barcelona/04.webp?v=7492354f"
-],
-"x": {
-"title": "Fura Dels Baus Barcelona",
-"place": "Barcelona, Spain, 2015",
-"sub": "Corporate",
-"tags": [],
-"meta": [
-[
-"Location",
-"Barcelona, Spain"
-],
-[
-"Area",
-"250 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>La Fura dels Baus, a Spanish theatrical group, is known for its boundary-breaking performances that immerse the audience. Their office is designed as a biomorphic, luminous “stomach” that digests ideas, blurring the lines between acting and working. The space accommodates meetings, exhibitions, and performances, with an exterior area for storage and private meetings.</p><p>At its core is Meteorite, a glass and steel structure inspired by pallasite meteors. It houses 21 transparent capsules cultivating microalgae like Chlorella Vulgaris and Synechocystis 6803, which generate oxygen and absorb CO₂—producing 10 liters of oxygen per day, 8-10 times more than a conifer forest.</p><p>Created using computational design and traditional Murano glassblowing, Meteorite was presented at HOST Milano 2017, showcasing algae’s gastronomic potential with chef Graziano Prest.</p>"
-},
-"t": "miniature/03_interior/36_fura-dels-baus-barcelona.webp?v=b1546d20"
-},
-"interior/spanish-pavilion-dubai-expo": {
-"f": [
-{
-"v": "foto/03_interior/37_spanish-pavilion-dubai-expo/00_video.mp4?v=71079116",
-"p": "foto/03_interior/37_spanish-pavilion-dubai-expo/00_video.poster.webp?v=8a313200"
-},
-"foto/03_interior/37_spanish-pavilion-dubai-expo/01.webp?v=ed94e225",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/02.webp?v=281e233c",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/03.webp?v=1feccd19",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/04.webp?v=160e78db",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/05.webp?v=794fe9f5",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/7.webp?v=313d42a4",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/9.webp?v=de3d719e",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/10.webp?v=1ccfd8b7"
-],
-"x": {
-"title": "Spanish Pavilion, Dubai Expo",
-"place": "Dubai, UAE, 2021",
-"sub": "Expo & Pavilions",
-"tags": [],
-"meta": [
-[
-"Location",
-"Dubai, UAE"
-],
-[
-"Typology",
-"National Pavilion"
-],
-[
-"Area",
-"2300 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>The Spanish Pavilion at Expo Dubai 2020 presented Spain’s vision for sustainability through an immersive forest-like environment. Organized around biodiversity, resource balance, and collective intelligence, the pavilion combined interactive installations and educational displays to highlight innovation in ecology, food systems, and renewable technologies.</p><p>The visitor journey began in the lower gallery, where sustainability became a sequence of spatial experiences. Marine landscapes, microalgae incubators, recreated forests, smart agriculture, renewable energy models, and connected territories showed Spain’s research and applied solutions. Interactive floors, caustic projections, holograms, and audiovisual content created a playful way to engage with complex topics. The “Tree of Balance” formed the emotional core of the route, responding to each visitor’s answers and making sustainable behaviour visible through a living, changing symbol.</p>"
-},
-"c": [
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/01.webp?v=6e97d1f6",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/02.webp?v=b5bd689e",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/03.webp?v=7d931f09",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/04.webp?v=ff9a2ad8",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/05.webp?v=20cadda0",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/06.webp?v=790cca6e",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/07.webp?v=3f3939cc",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/08.webp?v=ce1248dd",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/09.webp?v=401b1cee",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/10.webp?v=cb067429",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/11.webp?v=d1b04787",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/12.webp?v=f1949a88",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/13.webp?v=ec747b0b",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/14.webp?v=9926e22f",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/15.webp?v=192cdac1",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/16.webp?v=48605ad5",
-"foto/03_interior/37_spanish-pavilion-dubai-expo/construction/17.webp?v=a61ed42e"
-],
-"t": "miniature/03_interior/37_spanish-pavilion-dubai-expo.webp?v=3b7caf47"
-},
-"interior/expo-2020-dubai-menasa-emirati-design-platform": {
-"f": [
-{
-"v": "foto/03_interior/38_expo-2020-dubai-menasa-emirati-design-platform/00_video.mp4?v=6429384d",
-"p": "foto/03_interior/38_expo-2020-dubai-menasa-emirati-design-platform/00_video.poster.webp?v=7dfa9183"
-},
-"foto/03_interior/38_expo-2020-dubai-menasa-emirati-design-platform/01.webp?v=73efbeae",
-"foto/03_interior/38_expo-2020-dubai-menasa-emirati-design-platform/02.webp?v=e5f0a82d",
-"foto/03_interior/38_expo-2020-dubai-menasa-emirati-design-platform/03.webp?v=db93cce9"
-],
-"x": {
-"title": "Expo 2020 Dubai Menasa, Emirati Design Platform",
-"place": "Dubai, UAE, 2021",
-"sub": "Expo & Pavilions",
-"tags": [],
-"meta": [
-[
-"Location",
-"Dubai, UAE"
-],
-[
-"Typology",
-"Art installation for exhibition"
-],
-[
-"Curated By",
-"Samer Yamani"
-],
-[
-"Area",
-"13 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>MENASA is a design platform showcasing over 40 local and international designers, telling stories from the UAE through exclusive collections. A result of the collaboration between Rami Al-Ali and External Reference, the 13-meter installation next to Al Wasl Plaza features organic lines of sound that capture visitors attention.</p><p>The sculpture integrates digital fabrication with traditional Emirati craftsmanship. Made from PLA, a biopolymer derived from renewable sources, it is partially covered with natural palm fibers, Talli (traditional embroidery), Sadu (Bedouin weaving) and hand-worked cotton fishing nets, crafted to haute couture standards. The installation serves as the manifesto of the projects selected by MENASA for Expo Dubai 2020, running from October 2021 to March 2022.</p>"
-},
-"t": "miniature/03_interior/38_expo-2020-dubai-menasa-emirati-design-platform.webp?v=71c6b041"
-},
-"interior/spanish-pavilion-yeosu-expo": {
-"f": [
-{
-"v": "foto/03_interior/39_spanish-pavilion-yeosu-expo/00_video.mp4?v=5233e2ec",
-"p": "foto/03_interior/39_spanish-pavilion-yeosu-expo/00_video.poster.webp?v=745fdd88"
-},
-"foto/03_interior/39_spanish-pavilion-yeosu-expo/01.webp?v=f380217b",
-"foto/03_interior/39_spanish-pavilion-yeosu-expo/02.webp?v=e2e5911a",
-"foto/03_interior/39_spanish-pavilion-yeosu-expo/03.webp?v=d70e2b29",
-"foto/03_interior/39_spanish-pavilion-yeosu-expo/04.webp?v=c184d2fa",
-"foto/03_interior/39_spanish-pavilion-yeosu-expo/05.webp?v=a9e67362",
-"foto/03_interior/39_spanish-pavilion-yeosu-expo/06.webp?v=94a2d794",
-"foto/03_interior/39_spanish-pavilion-yeosu-expo/07.webp?v=d48fbc71",
-"foto/03_interior/39_spanish-pavilion-yeosu-expo/08.webp?v=41dd49ec",
-"foto/03_interior/39_spanish-pavilion-yeosu-expo/09.webp?v=8b8a8d7f"
-],
-"x": {
-"title": "Spanish Pavilion, Yeosu Expo",
-"place": "Yeosu, South Korea, 2012",
-"sub": "Expo & Pavilions",
-"tags": [],
-"meta": [
-[
-"Location",
-"Yeosu, South Korea"
-],
-[
-"Typology",
-"Exhibition"
-],
-[
-"Area",
-"1000 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>At Expo Yeosu 2012, Spain presented “Spain Explores,” an exhibition celebrating its maritime exploration and scientific research. Through a sequence of immersive spaces, from historic sea routes to a deep ocean installation, the pavilion transformed nautical discoveries into a sensory experience while highlighting Spain’s commitment to ocean research and sustainability.</p><p>The exhibition unfolds in four stages, guiding visitors from cartographic routes to the depths of the ocean. The central narrative links Columbus, Malaspina, and the Malaspina 2010 expedition, showing how exploration evolved from navigation to scientific research. In the Deep Ocean space, water samples collected at 5,000 meters become the core material of the installation. Their forms recall laboratory tubes and amphorae, creating a glowing abyssal landscape activated by projected water movement. The journey ends with a Dymaxion map that turns scientific data into a visual field of discovery, linking knowledge, memory, and the future of the seas.</p>"
-},
-"c": [
-"foto/03_interior/39_spanish-pavilion-yeosu-expo/construction/01.webp?v=04325b26",
-"foto/03_interior/39_spanish-pavilion-yeosu-expo/construction/02.webp?v=df042e21",
-"foto/03_interior/39_spanish-pavilion-yeosu-expo/construction/03.webp?v=b5e58599",
-"foto/03_interior/39_spanish-pavilion-yeosu-expo/construction/04.webp?v=767edfe6",
-"foto/03_interior/39_spanish-pavilion-yeosu-expo/construction/05.webp?v=336744d9",
-"foto/03_interior/39_spanish-pavilion-yeosu-expo/construction/06.webp?v=726ef8ca",
-"foto/03_interior/39_spanish-pavilion-yeosu-expo/construction/07.webp?v=f0f3853d"
-],
-"t": "miniature/03_interior/39_spanish-pavilion-yeosu-expo.webp?v=97bb1745"
-},
-"interior/bershka-x-lollapalooza": {
-"f": [
-"foto/03_interior/40_bershka-x-lollapalooza/01.webp?v=c9bd3611",
-"foto/03_interior/40_bershka-x-lollapalooza/02.webp?v=1e695c6b",
-"foto/03_interior/40_bershka-x-lollapalooza/03.webp?v=36a5daf0"
-],
-"x": {
-"title": "Bershka X Lollapalooza",
-"place": "Paris, France, 2022",
-"sub": "Expo & Pavilions",
-"tags": [],
-"meta": [
-[
-"Location",
-"Paris, France"
-],
-[
-"Typology",
-"Pavilion"
-],
-[
-"Area",
-"115 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>External Reference was commissioned by fashion brand Bershka to design the Bershka Custom House at the Lollapalooza music festival in Paris. The stand upholds the unique identity of the brand: young-minded, bold, and real. The design incorporates a powerful graphic identity with Bershka’s customization technologies in a playful way to create and celebrate the experience of the customer and the brand. The eye-catching installation where Bershka’s newly developed physical-digital collection and their digital mascots Lil’ Kreets, which manifest as 3-meter-tall inflatables, are used as a canvas for the customization features of the collection.</p><p>The stand takes shape from the juxtaposition of the containers together with other primary architectural shapes, which are combined with a bold and colorful palette, drawing the attention of the festival attendees, inviting them to venture into the different zones that Bershka’s Custom House offers.</p><p>The customer journey starts on the ground floor at the customization lab where visitors can create unique designs on the screens. The experience is elevated and immersive when the visitor reaches the first floor which features a 3D Dressing Room Experience where they can try on and visualize themselves wearing digital garments created solely for this festival. The floor also features an art installation that fills the central patio with vibrant coloured fabric hanging from the metal structure for the stand. The rest of the space acts as a lounge where the visitors can hang out, and relax. This pop-up retail project draws attention to the need of innovation and customization in the ever-evolving and fast-changing retail sector.</p>"
-},
-"t": "miniature/03_interior/40_bershka-x-lollapalooza.webp?v=4df02d24"
-},
-"interior/european-union-pavilion": {
-"f": [
-"foto/03_interior/41_european-union-pavilion/01.webp?v=e932ed58",
-"foto/03_interior/41_european-union-pavilion/02.webp?v=2256552f",
-"foto/03_interior/41_european-union-pavilion/03.webp?v=0f9bc418",
-"foto/03_interior/41_european-union-pavilion/04.webp?v=4f5a6c36",
-"foto/03_interior/41_european-union-pavilion/05.webp?v=62c272cb"
-],
-"x": {
-"title": "European Union Pavilion",
-"place": "Guadalajara, México, 2023",
-"sub": "Expo & Pavilions",
-"tags": [],
-"meta": [
-[
-"Location",
-"Guadalajara, México"
-],
-[
-"Typology",
-"Exhibition Pavilion"
-],
-[
-"Area",
-"1,130 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>For the 2023 Guadalajara International Book Fair, the European Union Pavilion was designed under the theme “Building a Union of Cultures.” Inspired by the New European Bauhaus, it combines geometric forms, cultural spaces, and sustainable materials to create an experiential environment that strengthens ties between the EU, Mexico, and Latin America.</p><p>The pavilion brings together a bookstore, central agora, digital media library, and interactive installation within a cohesive spatial system. Colour and geometry help spatially define each function. A textile roof represents the EU member countries, adding rhythm, identity, and warmth to the interior.</p><p>Traditional sarape fabric creates a direct link with Mexican craft, while 3D-printed plants made from recycled plastic and PURE.TECH introduce a technological layer that absorbs CO₂. Designed with circularity in mind, most materials were planned for reuse or recycling.</p>"
-},
-"t": "miniature/03_interior/41_european-union-pavilion.webp?v=9ac2a979"
-},
-"interior/braga-fc-museum": {
-"f": [
-"foto/03_interior/42_braga-fc-museum/01.webp?v=459e4952",
-"foto/03_interior/42_braga-fc-museum/02.webp?v=a51beba8",
-"foto/03_interior/42_braga-fc-museum/03.webp?v=9d625fb5",
-"foto/03_interior/42_braga-fc-museum/04.webp?v=e4373c51",
-"foto/03_interior/42_braga-fc-museum/05.webp?v=1ff0e17f",
-"foto/03_interior/42_braga-fc-museum/06.webp?v=dc397acc",
-"foto/03_interior/42_braga-fc-museum/07.webp?v=6fcad005",
-"foto/03_interior/42_braga-fc-museum/08.webp?v=4e9c7911",
-"foto/03_interior/42_braga-fc-museum/09.webp?v=49979d22",
-"foto/03_interior/42_braga-fc-museum/10.webp?v=6596dd01",
-"foto/03_interior/42_braga-fc-museum/11.webp?v=e82fe756",
-"foto/03_interior/42_braga-fc-museum/12.webp?v=e1812c00",
-"foto/03_interior/42_braga-fc-museum/13.webp?v=f8c75412",
-"foto/03_interior/42_braga-fc-museum/14.webp?v=b14ffc2e",
-"foto/03_interior/42_braga-fc-museum/15.webp?v=cbd50748"
-],
-"x": {
-"title": "Braga FC Museum",
-"place": "Braga, Portugal, 2023",
-"sub": "Museum & Exhibition",
-"tags": [],
-"meta": [
-[
-"Location",
-"Braga, Portugal"
-],
-[
-"Typology",
-"Exhibition"
-],
-[
-"Area",
-"2600 m2"
-],
-[
-"Status",
-"Under Construction"
-]
-],
-"body": "<p>The Municipal Stadium of Braga connects nature and city, offering spectators views of the monumental quarry on one side and Braga's cityscape on the other. This fusion of football, nature and urban life sets the stage for the S.C. Braga Museum, which bridges the city's history with the club's legacy.</p><p>The museum invites fans to explore new ways to connect with their team while discovering Braga's evolution. Using the quarry as a central theme, the exhibition intertwines the team's achievements with the city's heritage, creating a unified narrative.</p><p>A standout feature is an immersive experience simulating match-day excitement. Through advanced audiovisual technology, fans can feel the stadium's energy, hearing chants, cheers and even vibrations, deepening their emotional bond with S.C. Braga. This holistic approach unites stadium, city and team in a single fan experience.</p>"
-},
-"t": "miniature/03_interior/42_braga-fc-museum.webp?v=1b5a6b3d"
-},
-"interior/liga-portugal": {
-"f": [
-"foto/03_interior/43_liga-portugal/01.webp?v=b87201ce",
-"foto/03_interior/43_liga-portugal/02.webp?v=2e7df6bf",
-"foto/03_interior/43_liga-portugal/03.webp?v=e9de446b",
-"foto/03_interior/43_liga-portugal/04.webp?v=dd82a0ed"
-],
-"x": {
-"title": "Liga Portugal",
-"place": "Porto, Portugal, 2024",
-"sub": "Museum & Exhibition",
-"tags": [],
-"meta": [
-[
-"Location",
-"Porto, Portugal"
-],
-[
-"Typology",
-"Exhibition"
-],
-[
-"Area",
-"270 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>The concept for the Liga Portugal museum in Porto offers visitors an immersive journey that mirrors a player's experience during a football match. As visitors enter the first space, they are greeted by a tunnel reminiscent of a stadium entrance, where the distant sound of cheering fans fills the air. This builds anticipation as they move towards the main exhibition area, designed to resemble the grandeur of a football stadium itself.</p><p>The next section takes visitors into a locker room setting, where they can explore the history and timeline of the league along with a display of trophies, continuing the feeling of being inside the stadium. Finally, visitors return through a tunnel-like space, symbolising the exit after the match, creating a full-circle experience that captures the essence of a player's journey before, during and after the game.</p>"
-},
-"t": "miniature/03_interior/43_liga-portugal.webp?v=077df171"
-},
-"interior/real-madrid-museum": {
-"f": [
-"foto/03_interior/44_real-madrid-museum/01.webp?v=5674fd82",
-"foto/03_interior/44_real-madrid-museum/02.webp?v=f6cd9a32",
-"foto/03_interior/44_real-madrid-museum/03.webp?v=7f5a9e73",
-"foto/03_interior/44_real-madrid-museum/04.webp?v=fc22d538",
-"foto/03_interior/44_real-madrid-museum/05.webp?v=80119bd0",
-"foto/03_interior/44_real-madrid-museum/06.webp?v=ab083004",
-"foto/03_interior/44_real-madrid-museum/07.webp?v=5296959c",
-"foto/03_interior/44_real-madrid-museum/08.webp?v=d70a2011",
-"foto/03_interior/44_real-madrid-museum/09.webp?v=dc543109",
-"foto/03_interior/44_real-madrid-museum/10.webp?v=6b2f777d",
-"foto/03_interior/44_real-madrid-museum/11.webp?v=a8281d8d"
-],
-"x": {
-"title": "Real Madrid Museum",
-"place": "Madrid, Spain, 2021",
-"sub": "Museum & Exhibition",
-"tags": [],
-"meta": [
-[
-"Location",
-"Madrid, Spain"
-],
-[
-"Typology",
-"Museum & Exhibition"
-],
-[
-"Area",
-"5000 m2"
-],
-[
-"Status",
-"Concept Design Proposal"
-]
-],
-"body": "<p>The project for the exhibition of the new museum is based on the celebration of Real Madrid Football Club, its iconic players and its history.</p><p>The main concept was to transform a didactic journey into a fully interactive experience, where the digital is mixed with the physical through the latest technologies: digital fabrication, projection mapping, inflatable skins, dynamic mechanical displays, kinetic art installations, holograms, immersive rooms and interactive gaming rooms.</p>"
-},
-"t": "miniature/03_interior/44_real-madrid-museum.webp?v=301de0b1"
-},
-"interior/shenzhen-science-museum-main-installation": {
-"f": [
-{
-"v": "foto/03_interior/45_shenzhen-science-museum-main-installation/00_video.mp4?v=a99cc084",
-"p": "foto/03_interior/45_shenzhen-science-museum-main-installation/00_video.poster.webp?v=4486a25d"
-},
-"foto/03_interior/45_shenzhen-science-museum-main-installation/00a_02.webp?v=c3f2e8ca",
-"foto/03_interior/45_shenzhen-science-museum-main-installation/01.webp?v=d3b959cd",
-"foto/03_interior/45_shenzhen-science-museum-main-installation/03.webp?v=879744c0",
-"foto/03_interior/45_shenzhen-science-museum-main-installation/04.webp?v=31af1b8f",
-"foto/03_interior/45_shenzhen-science-museum-main-installation/05.webp?v=c0b11803",
-"foto/03_interior/45_shenzhen-science-museum-main-installation/06.webp?v=a2421441",
-"foto/03_interior/45_shenzhen-science-museum-main-installation/07.webp?v=3ae2773c",
-"foto/03_interior/45_shenzhen-science-museum-main-installation/08.webp?v=519e9902",
-"foto/03_interior/45_shenzhen-science-museum-main-installation/09.webp?v=bb1ff3ba"
-],
-"x": {
-"title": "Shenzhen Science Museum Main Installation",
-"place": "Shenzhen, China, 2020",
-"sub": "Museum & Exhibition",
-"tags": [],
-"meta": [
-[
-"Location",
-"Shenzhen, China"
-],
-[
-"Typology",
-"Museum & Exhibition"
-],
-[
-"Area",
-"6600 m2"
-],
-[
-"Status",
-"Concept Design Proposal"
-]
-],
-"body": "<p>Fractal science reveals a universal geometric matrix that is self-evident throughout nature. We live in a universe of electromagnetic fractal waves: every branch of energy in the universe is fractal, and since everything is energy, everything is self-similar.</p><p>The branching organism is the symbol of the whole of nature, human beings and technology, and of the interconnection between living and artificial elements in the world. Located in the central part of the museum hall, it draws people in and involves visitors in an immersive, interactive experience.</p>"
-},
-"t": "miniature/03_interior/45_shenzhen-science-museum-main-installation.webp?v=e12dec8e"
-},
-"interior/yota-pavilion-ii": {
-"f": [
-"foto/03_interior/46_yota-pavilion-ii/01.webp?v=fa97fbd7",
-"foto/03_interior/46_yota-pavilion-ii/02.webp?v=ce14ed3b",
-"foto/03_interior/46_yota-pavilion-ii/03.webp?v=c5675e53",
-"foto/03_interior/46_yota-pavilion-ii/04.webp?v=73456a88",
-"foto/03_interior/46_yota-pavilion-ii/05.webp?v=1d4629fd",
-"foto/03_interior/46_yota-pavilion-ii/06.webp?v=fdcbe5b7"
-],
-"x": {
-"title": "Yota Pavilion II",
-"place": "Barcelona, Spain, 2014",
-"sub": "Expo & Pavilions",
-"tags": [],
-"meta": [
-[
-"Location",
-"Barcelona, Spain"
-],
-[
-"Typology",
-"Trade-fair Pavilion"
-],
-[
-"Area",
-"200 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>Designed for Yota at the 2014 Mobile World Congress in Barcelona, this booth created a sensory experience through light, music and projections. A topographic ceiling, paired with rhythmic music, captured attention, while an eroded technological landscape below mirrored its design.</p><p>Inside, smooth ribbon-like forms served functional purposes, expanding to showcase devices or contracting for projection areas. The design integrated technical spaces and meeting rooms seamlessly within the flowing structure. The exterior featured a dark, perforated surface that revealed the glowing interior, creating a welcoming plaza where visitors could explore Yota's latest products.</p>"
-},
-"t": "miniature/03_interior/46_yota-pavilion-ii.webp?v=1fa8fc57"
-},
-"interior/expo-2020-dubai-peru-pavilion-exhibition": {
-"f": [
-"foto/03_interior/47_expo-2020-dubai-peru-pavilion-exhibition/00a_02.webp?v=73207e28",
-"foto/03_interior/47_expo-2020-dubai-peru-pavilion-exhibition/01.webp?v=3c3abb5c",
-"foto/03_interior/47_expo-2020-dubai-peru-pavilion-exhibition/03.webp?v=8798a6bd",
-"foto/03_interior/47_expo-2020-dubai-peru-pavilion-exhibition/04.webp?v=afd092db",
-"foto/03_interior/47_expo-2020-dubai-peru-pavilion-exhibition/05.webp?v=ff79c1ae",
-"foto/03_interior/47_expo-2020-dubai-peru-pavilion-exhibition/06.webp?v=be8b7fa7",
-"foto/03_interior/47_expo-2020-dubai-peru-pavilion-exhibition/07.webp?v=85d931ae",
-"foto/03_interior/47_expo-2020-dubai-peru-pavilion-exhibition/08.webp?v=af6daed8",
-"foto/03_interior/47_expo-2020-dubai-peru-pavilion-exhibition/09.webp?v=bcae7120",
-"foto/03_interior/47_expo-2020-dubai-peru-pavilion-exhibition/10.webp?v=01c1ad65"
-],
-"x": {
-"title": "Expo 2020 Dubai Peru Pavilion Exhibition",
-"place": "Dubai, UAE, 2021",
-"sub": "Expo & Pavilions",
-"tags": [],
-"meta": [
-[
-"Location",
-"Dubai, UAE"
-],
-[
-"Typology",
-"EXPO Exhibition"
-],
-[
-"Area",
-"1600 m2"
-],
-[
-"Status",
-"Concept Design Proposal"
-]
-],
-"body": "<p>From the mountains to the coast, from tradition to the present, from Peru to the world. The pavilion is conceived as a holistic learning experience of Peruvian wisdom, formed by partial experiences lived in each room and structured as a journey across the three theme axes of Expo 2020 Dubai.</p><p>Mobility, through the Peruvian people: from the cradle of the Inca civilisation in the mountains to the coast, cradle of the oldest civilisations, and today from Peru to the world, through superfoods and gastronomy. Sustainability, as part of a Peruvian wisdom based on living in harmony with nature. Opportunity, through the promotion of innovation projects, and especially superfoods.</p>"
-},
-"t": "miniature/03_interior/47_expo-2020-dubai-peru-pavilion-exhibition.webp?v=1cf2ca1d"
-},
-"interior/expo-2020-dubai-india-pavilion-exhibition": {
-"f": [
-"foto/03_interior/48_expo-2020-dubai-india-pavilion-exhibition/01.webp?v=26117164",
-"foto/03_interior/48_expo-2020-dubai-india-pavilion-exhibition/02.webp?v=a04e8381",
-"foto/03_interior/48_expo-2020-dubai-india-pavilion-exhibition/03.webp?v=1935f7fb",
-"foto/03_interior/48_expo-2020-dubai-india-pavilion-exhibition/04.webp?v=4364bfee",
-"foto/03_interior/48_expo-2020-dubai-india-pavilion-exhibition/05.webp?v=06956368",
-"foto/03_interior/48_expo-2020-dubai-india-pavilion-exhibition/06.webp?v=0172d991",
-"foto/03_interior/48_expo-2020-dubai-india-pavilion-exhibition/07.webp?v=e94db4d3"
-],
-"x": {
-"title": "Expo 2020 Dubai India Pavilion Exhibition",
-"place": "Dubai, UAE, 2021",
-"sub": "Expo & Pavilions",
-"tags": [],
-"meta": [
-[
-"Location",
-"Dubai, UAE"
-],
-[
-"Typology",
-"EXPO Exhibition"
-],
-[
-"Status",
-"Concept Design Proposal"
-]
-],
-"body": "<p>The project's mission is to showcase India's future, innovation and research by turning a didactic exhibit into a sensory experience that goes to the heart of the visitor.</p><p>The exhibition is defined by a continuous, curved surface that identifies the different topics addressed in the space. Its organic shape produces a fluid connection from one space to the next, carrying the visitor towards an unexpected dimension. To achieve this, the floor is lifted 70 cm with a glass technical pavement floating over a stepped topography, a nod to India's topographic diversity and to its architectural step wells.</p><p>Visitors float over this topography, against a background screen that changes to create dramatic experiences coherent with the topic of each space.</p>"
-},
-"t": "miniature/03_interior/48_expo-2020-dubai-india-pavilion-exhibition.webp?v=651b6bb8"
-},
-"interior/spanish-pavilion-expo-2027-belgrade": {
-"f": [
-"foto/03_interior/49_spanish-pavilion-expo-2027-belgrade/01.webp?v=2bfd74ba",
-"foto/03_interior/49_spanish-pavilion-expo-2027-belgrade/02.webp?v=07b90da1",
-"foto/03_interior/49_spanish-pavilion-expo-2027-belgrade/03.webp?v=202db90a",
-"foto/03_interior/49_spanish-pavilion-expo-2027-belgrade/04.webp?v=b90f0611",
-"foto/03_interior/49_spanish-pavilion-expo-2027-belgrade/05.webp?v=692551b2",
-"foto/03_interior/49_spanish-pavilion-expo-2027-belgrade/06.webp?v=d9e262a6",
-"foto/03_interior/49_spanish-pavilion-expo-2027-belgrade/07.webp?v=bd331753",
-"foto/03_interior/49_spanish-pavilion-expo-2027-belgrade/08.webp?v=63b87a1e",
-"foto/03_interior/49_spanish-pavilion-expo-2027-belgrade/09.webp?v=aa3e597b",
-"foto/03_interior/49_spanish-pavilion-expo-2027-belgrade/10.webp?v=f643fe5b"
-],
-"x": {
-"title": "Spanish Pavilion, Expo 2027 Belgrade",
-"place": "Belgrade, Serbia, 2027",
-"sub": "Expo & Pavilions",
-"tags": [],
-"meta": [
-[
-"Location",
-"Belgrade, Serbia"
-],
-[
-"Typology",
-"National Pavilion"
-],
-[
-"Area",
-"972 m2"
-],
-[
-"Status",
-"Competition Proposal"
-]
-],
-"body": "<p>For Expo 2027 Belgrade, themed \"Play for Humanity: Sport and Music for All\", the Spanish Pavilion shifts the motto from play for to play as: play is not a tool for humanity, but the way we first learn to live together. The project takes the Spanish plaza as its model, nocturnal, multigenerational and festive, where there is no line between those who watch and those who join in, and reinterprets it as an open exhibition space where visitors move freely and decide whether to observe or take part.</p><p>The route unfolds in two phases. The Awakening, a low, dense threshold lined with backlit phrases, slows the rhythm of the street before opening onto the Plaza: a space of crossed plywood ribs whose oversized arcades recall the world seen through a child's eyes. At its centre, a 16.5 × 9 m walkable LED floor becomes the game board, while the light shifts towards night and a soundtrack by Niño de Elche moves from flamenco to electronic. The arcades are clad in 3,567 recycled-plastic tiles, 3D-printed from drawings of plazas made by children in Spanish and Serbian schools. When the Expo closes, each tile is given to a visitor: the pavilion disappears, the children's gaze remains.</p>"
-},
-"t": "miniature/03_interior/49_spanish-pavilion-expo-2027-belgrade.webp?v=2147cc5f"
-},
-"interior/spanish-pavilion-expo-osaka-2025": {
-"f": [
-"foto/03_interior/50_spanish-pavilion-expo-osaka-2025/00_facade.webp?v=8fd551b9",
-"foto/03_interior/50_spanish-pavilion-expo-osaka-2025/01.webp?v=c1df7caf",
-"foto/03_interior/50_spanish-pavilion-expo-osaka-2025/02.webp?v=68f2f09a",
-"foto/03_interior/50_spanish-pavilion-expo-osaka-2025/03.webp?v=2593617a",
-"foto/03_interior/50_spanish-pavilion-expo-osaka-2025/04.webp?v=91cb5150"
-],
-"x": {
-"title": "Spanish Pavilion, Expo Osaka 2025",
-"place": "Osaka, Japan, 2025",
-"sub": "Expo & Pavilions",
-"tags": [],
-"meta": [
-[
-"Location",
-"Osaka, Japan"
-],
-[
-"Typology",
-"National Pavilion"
-]
-],
-"body": "<p>The Spanish Pavilion at Expo Osaka 2025 presents Spain's vision for ocean sustainability and maritime heritage through an immersive, multi-sensory environment. Organized around geological history, naval exploration, and the blue economy, the pavilion seamlessly combines advanced technologies, such as interactive LED tables, programmable water walls, and holographic displays, with sustainable materials, including recycled Mediterranean plastics used to recreate authentic Posidonia seagrass meadows.</p><p>The overall visitor experience guides guests through a narrative journey that merges past navigational milestones, like the first circumnavigation, with cutting-edge solutions in marine biotechnology, renewable energy, and sustainable tourism. By engaging the public in interactive challenges where their collective decisions directly shape the digital marine ecosystems, the pavilion fosters a deep, conscious commitment to global ocean preservation and a sustainable future for coming generations.</p>"
-},
-"t": "miniature/03_interior/50_spanish-pavilion-expo-osaka-2025.webp?v=3831ea79"
-},
-"interior/earlier-mona-lisa-exhibition": {
-"f": [
-"foto/03_interior/51_earlier-mona-lisa-exhibition/01.webp?v=4001bfa5",
-"foto/03_interior/51_earlier-mona-lisa-exhibition/02.webp?v=250d5bf3"
-],
-"x": {
-"title": "Earlier Mona Lisa Exhibition",
-"place": "Florence, Italy, 2019",
-"sub": "Museum & Exhibition",
-"tags": [],
-"meta": [
-[
-"Location",
-"Palazzo Bastogi, Florence, Italy"
-],
-[
-"Typology",
-"Exhibition"
-],
-[
-"Client",
-"The Mona Lisa Foundation"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>Designed for The Mona Lisa Foundation in Palazzo Bastogi, the exhibition marked the return of the \"Earlier Mona Lisa\" to Florence, the city where it was painted, five hundred years after the death of Leonardo da Vinci. It was also the first time the painting could be seen by the public in Europe.</p><p>The route is tablet-led and unfolds room by room, presenting the discovery of the painting together with the historical, scientific, mathematical and comparative evidence behind its attribution. At its heart, the painting sits in a custom-designed case with fluctuating light that reveals Leonardo's mastery of light and shadow. A dedicated Kids Tour opens the story to younger visitors, while tactile reproductions of both the Louvre \"Mona Lisa\" and the \"Earlier Mona Lisa\", developed with the Italian Union of the Blind and Partially Sighted and the University of Florence, accompany the audio tour and make the exhibition accessible to all.</p>"
-},
-"t": "miniature/03_interior/51_earlier-mona-lisa-exhibition.webp?v=b9c253ed"
-},
-"interior/crep-pop-up-store": {
-"f": [
-"foto/03_interior/52_crep-pop-up-store/01.webp?v=32a38514",
-"foto/03_interior/52_crep-pop-up-store/02.webp?v=119b3aff",
-"foto/03_interior/52_crep-pop-up-store/03.webp?v=9331eb20",
-"foto/03_interior/52_crep-pop-up-store/04.webp?v=1bed3e1a",
-"foto/03_interior/52_crep-pop-up-store/05.webp?v=3703ba28",
-"foto/03_interior/52_crep-pop-up-store/06.webp?v=cd7ad942",
-"foto/03_interior/52_crep-pop-up-store/07.webp?v=6fb755c0",
-"foto/03_interior/52_crep-pop-up-store/08.webp?v=d8b5fa26"
-],
-"x": {
-"title": "CREP Pop Up Store",
-"place": "Manchester, United Kingdom, 2025",
-"sub": "Retail",
-"tags": [],
-"meta": [
-[
-"Location",
-"Manchester, United Kingdom"
-],
-[
-"Typology",
-"Retail"
-],
-[
-"Client",
-"CREP Protect"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>Designed by External Reference for CREP Protect, this Pop Up Store is located inside JD Sports’ global flagship in Manchester, the world’s largest. Far from a conventional retail unit, the store reimagines the urban kiosk as a compact, self-sufficient module. Inspired by the functionality of supermarkets, the layout elevates sneaker care products to daily essentials. A sculptural ping-pong table echoes the brand’s iconic spray bottles and invites spontaneous interaction.</p><p>Inside, a central island organizes the visitor flow around display units, service counters, and a gamified Cop or Flow experience. The design merges physicality and utility, using padded volumes, yellow wired glass, and custom furniture to project CREP’s identity into space. The store’s modularity and recognizable form allow it to operate across diverse urban environments, reinforcing sneaker care as a part of everyday culture.</p>"
-},
-"t": "miniature/03_interior/52_crep-pop-up-store.webp?v=004d5c78"
+"foto/03_interior/27_presentedby-x-riyadh/construction/01.webp?v=95222556",
+"foto/03_interior/27_presentedby-x-riyadh/construction/02.webp?v=d05db040",
+"foto/03_interior/27_presentedby-x-riyadh/construction/03.webp?v=a0f79e33",
+"foto/03_interior/27_presentedby-x-riyadh/construction/04.webp?v=6aa38920",
+"foto/03_interior/27_presentedby-x-riyadh/construction/05.webp?v=03de439f"
+],
+"t": "miniature/03_interior/27_presentedby-x-riyadh.webp?v=d33b36a8"
 },
 "interior/presentedby-x-abu-dhabi": {
 "f": [
-"foto/03_interior/53_presentedby-x-abu-dhabi/01.webp?v=8fd4ab3f",
-"foto/03_interior/53_presentedby-x-abu-dhabi/02.webp?v=fe684bf5",
-"foto/03_interior/53_presentedby-x-abu-dhabi/03.webp?v=9e18b726",
-"foto/03_interior/53_presentedby-x-abu-dhabi/04.webp?v=bfc66508",
-"foto/03_interior/53_presentedby-x-abu-dhabi/05.webp?v=5d081572",
-"foto/03_interior/53_presentedby-x-abu-dhabi/06.webp?v=a7abc36c"
+"foto/03_interior/28_presentedby-x-abu-dhabi/01.webp?v=8fd4ab3f",
+"foto/03_interior/28_presentedby-x-abu-dhabi/02.webp?v=fe684bf5",
+"foto/03_interior/28_presentedby-x-abu-dhabi/03.webp?v=9e18b726",
+"foto/03_interior/28_presentedby-x-abu-dhabi/04.webp?v=bfc66508",
+"foto/03_interior/28_presentedby-x-abu-dhabi/05.webp?v=5d081572",
+"foto/03_interior/28_presentedby-x-abu-dhabi/06.webp?v=a7abc36c"
 ],
 "x": {
 "title": "PresentedBy X Abu Dhabi",
@@ -3314,54 +2382,15 @@ window.ERFOTO = {
 ],
 "body": "<p>Presented by debuts in Travel Retail with a new store at Abu Dhabi International Airport, in collaboration with Grupo Avolta. Designed by External Reference, the store offers an immersive shopping experience inspired by water as a symbol of calm in the bustling airport.</p><p>A digital waterfall marks the entrance, while 3D-printed panels mimic cascading water and shape the displays. At the center, a column resembling a fountain features a digital display simulating water particles, adding movement to the space.</p><p>Sustainability is central to the design: the 3D-printed panels use 70% recycled PET-G plastic, minimizing waste. The store also adopts a Design for Disassembly (DfD) approach, allowing materials to be reused. The concept combines a serene oasis with eco-conscious practices, promoting a circular economy.</p>"
 },
-"t": "miniature/03_interior/53_presentedby-x-abu-dhabi.webp?v=e8105fe7"
-},
-"interior/presentedby-x-harvey-nichols-london": {
-"f": [
-{
-"v": "foto/03_interior/54_presentedby-x-harvey-nichols-london/00_video.mp4?v=24ab6084",
-"p": "foto/03_interior/54_presentedby-x-harvey-nichols-london/00_video.poster.webp?v=b8b86836"
-},
-"foto/03_interior/54_presentedby-x-harvey-nichols-london/01.webp?v=d9c99ddb",
-"foto/03_interior/54_presentedby-x-harvey-nichols-london/02.webp?v=65d7a02f",
-"foto/03_interior/54_presentedby-x-harvey-nichols-london/03.webp?v=45e87670",
-"foto/03_interior/54_presentedby-x-harvey-nichols-london/04.webp?v=7139b2cc",
-"foto/03_interior/54_presentedby-x-harvey-nichols-london/05.webp?v=4be92673"
-],
-"x": {
-"title": "PresentedBy X Harvey Nichols London",
-"place": "London, UK, 2019",
-"sub": "Retail",
-"tags": [],
-"meta": [
-[
-"Location",
-"London, UK"
-],
-[
-"Typology",
-"Retail"
-],
-[
-"Area",
-"100 m2"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>For the concession launch of the Presented by brand at the Harvey Nichols department stores across the UK, we sought to maintain and further develop the characteristic brand identity created years earlier in our first collaboration with them, for their flagship store in London. The brick waves created for the first Presented by store have become an integral part of the brand’s identity and image, but for this collaboration with Harvey Nichols we had to take the idea much further.</p><p>The new programmable Techno Brick Wave represents the leap the brand has made over the years to become one of the country’s references in sneaker and urban hype culture. The programmable wall maintains the brand’s signature image while allowing it to renew itself constantly, simply by updating the visual content displayed on the wall, keeping the fresh feel that has come to represent it.</p><p>The fitting, originally created for the Harvey Nichols flagship store in Knightsbridge, had to allow rapid replication for the brand’s expansion across multiple Harvey Nichols stores in the UK. Even though each brick is a unique piece, algorithmic design combined with industrial laser cutting and a bespoke joining mechanism allows the fitting to be adapted to different stores throughout the UK, going from the design stage to being assembled and working in less than a month.</p>"
-},
-"t": "miniature/03_interior/54_presentedby-x-harvey-nichols-london.webp?v=3cf42754"
+"t": "miniature/03_interior/28_presentedby-x-abu-dhabi.webp?v=e8105fe7"
 },
 "interior/crep-protect-x-level-shoes": {
 "f": [
-"foto/03_interior/55_crep-protect-x-level-shoes/01.webp?v=7f2926bd",
-"foto/03_interior/55_crep-protect-x-level-shoes/02.webp?v=4c670bf5",
-"foto/03_interior/55_crep-protect-x-level-shoes/03.webp?v=3b1977ab",
-"foto/03_interior/55_crep-protect-x-level-shoes/04.webp?v=f4ca137d",
-"foto/03_interior/55_crep-protect-x-level-shoes/05.webp?v=78a2b128"
+"foto/03_interior/29_crep-protect-x-level-shoes/01.webp?v=7f2926bd",
+"foto/03_interior/29_crep-protect-x-level-shoes/02.webp?v=4c670bf5",
+"foto/03_interior/29_crep-protect-x-level-shoes/03.webp?v=3b1977ab",
+"foto/03_interior/29_crep-protect-x-level-shoes/04.webp?v=f4ca137d",
+"foto/03_interior/29_crep-protect-x-level-shoes/05.webp?v=78a2b128"
 ],
 "x": {
 "title": "Crep Protect X Level Shoes",
@@ -3388,26 +2417,28 @@ window.ERFOTO = {
 ],
 "body": "<p>The futuristic store welcomes visitors into a distinctive three-dimensional structure, hosting a range of exclusive activations for Dubai’s sneakerhead community. At its heart is the signature Crep Protect waterfall, a backdrop conceived for social media content, alongside glass display cases presenting some of the most sought-after sneaker drops and in-store touch screens where visitors play the brand’s Sneaker Ninja game to compete for monthly releases.</p><p>The experience continues with the first-ever Sneaker Crate Screen Wall, an interactive visual installation with screens fitted inside Crep Protect’s Sneaker Crates to showcase the latest product content. Developed together with the Crep Protect team, the design brings every element of the customer journey into a single space that immerses visitors in the brand’s DNA, right next door to the premium sneaker and streetwear consignment boutique Presentedby.</p>"
 },
-"t": "miniature/03_interior/55_crep-protect-x-level-shoes.webp?v=be516aa1"
+"t": "miniature/03_interior/29_crep-protect-x-level-shoes.webp?v=be516aa1"
 },
-"interior/presentedby-x-le-bon-marche": {
+"interior/crep-pop-up-store": {
 "f": [
-"foto/03_interior/56_presentedby-x-le-bon-marche/01.webp?v=16b16f9b",
-"foto/03_interior/56_presentedby-x-le-bon-marche/02.webp?v=96a8ee8f",
-"foto/03_interior/56_presentedby-x-le-bon-marche/03.webp?v=b491208f",
-"foto/03_interior/56_presentedby-x-le-bon-marche/04.webp?v=d1c8de7d",
-"foto/03_interior/56_presentedby-x-le-bon-marche/05.webp?v=ed037186",
-"foto/03_interior/56_presentedby-x-le-bon-marche/06.webp?v=eb9285fb"
+"foto/03_interior/30_crep-pop-up-store/01.webp?v=32a38514",
+"foto/03_interior/30_crep-pop-up-store/02.webp?v=119b3aff",
+"foto/03_interior/30_crep-pop-up-store/03.webp?v=9331eb20",
+"foto/03_interior/30_crep-pop-up-store/04.webp?v=1bed3e1a",
+"foto/03_interior/30_crep-pop-up-store/05.webp?v=3703ba28",
+"foto/03_interior/30_crep-pop-up-store/06.webp?v=cd7ad942",
+"foto/03_interior/30_crep-pop-up-store/07.webp?v=6fb755c0",
+"foto/03_interior/30_crep-pop-up-store/08.webp?v=d8b5fa26"
 ],
 "x": {
-"title": "PresentedBy X Le Bon Marché",
-"place": "Paris, France, 2020",
+"title": "CREP Pop Up Store",
+"place": "Manchester, United Kingdom, 2025",
 "sub": "Retail",
 "tags": [],
 "meta": [
 [
 "Location",
-"Le Bon Marché, Paris, France"
+"Manchester, United Kingdom"
 ],
 [
 "Typology",
@@ -3415,16 +2446,1083 @@ window.ERFOTO = {
 ],
 [
 "Client",
-"Presentedby"
+"CREP Protect"
 ],
 [
 "Status",
 "Built"
 ]
 ],
-"body": "<p>For the design of Presentedby at Le Bon Marché, External Reference drew inspiration from the Art Déco building where it is located, in particular from the square patterns of the historic glass canopies and from the iconic escalator. In the project, the square patterns become three-dimensional, arranging the trainers diagonally along two walls.</p><p>The volumetric matrix, fabricated in 3D-milled ash plywood, generates a wavy texture that reveals the layered structure of the wood. The square blocks are framed by brass lines and arranged to optimise the visual perception of the products. This geometric system of wooden blocks establishes a meaningful connection between tradition and future, craftsmanship and digital fabrication, Le Bon Marché and Presentedby.</p>"
+"body": "<p>Designed by External Reference for CREP Protect, this Pop Up Store is located inside JD Sports’ global flagship in Manchester, the world’s largest. Far from a conventional retail unit, the store reimagines the urban kiosk as a compact, self-sufficient module. Inspired by the functionality of supermarkets, the layout elevates sneaker care products to daily essentials. A sculptural ping-pong table echoes the brand’s iconic spray bottles and invites spontaneous interaction.</p><p>Inside, a central island organizes the visitor flow around display units, service counters, and a gamified Cop or Flow experience. The design merges physicality and utility, using padded volumes, yellow wired glass, and custom furniture to project CREP’s identity into space. The store’s modularity and recognizable form allow it to operate across diverse urban environments, reinforcing sneaker care as a part of everyday culture.</p>"
 },
-"t": "miniature/03_interior/56_presentedby-x-le-bon-marche.webp?v=a05c3484"
+"t": "miniature/03_interior/30_crep-pop-up-store.webp?v=004d5c78"
+},
+"interior/24-kilates-the-vault": {
+"f": [
+{
+"v": "foto/03_interior/31_24-kilates-the-vault/00_video.mp4?v=11a2aab5",
+"p": "foto/03_interior/31_24-kilates-the-vault/00_video.poster.webp?v=8fb1a1dd"
+},
+"foto/03_interior/31_24-kilates-the-vault/01.webp?v=4dd6d97b",
+"foto/03_interior/31_24-kilates-the-vault/02.webp?v=61edf49d",
+"foto/03_interior/31_24-kilates-the-vault/03.webp?v=f1d186ea",
+"foto/03_interior/31_24-kilates-the-vault/IMG_0858-min.webp?v=828e6038",
+"foto/03_interior/31_24-kilates-the-vault/IMG_0860-min.webp?v=590a1ae6"
+],
+"x": {
+"title": "24 Kilates - The Vault",
+"place": "Bangkok, Thailand, 2015",
+"sub": "Retail",
+"tags": [],
+"meta": [
+[
+"Location",
+"Bangkok, Thailand"
+],
+[
+"Typology",
+"Experiential Retail"
+],
+[
+"Area",
+"250 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>24 Kilates Bangkok transforms sneaker retail into an exclusive, emotionally engaging experience inspired by a luxury treasury. Vault-like interiors, safes, and concealed lockers create mystery and anticipation, encouraging discovery. The store enhances the allure of special-edition footwear from brands like Nike, Adidas, and Puma, strengthening the connection between customers, products, and brand identity.</p><p>The interior is organized through two contrasting atmospheres. A golden showroom, linked to the brand’s name, presents the products as precious objects within a secure and refined setting. From there, customers move into a darker area designed for trying on selected sneakers and hosting music events or DJ sessions. The use of gold and black reinforces the sense of luxury, secrecy, and access, turning each visit into a ritual of selection and reveal. The store builds desire through a controlled journey where products remain partly concealed until the customer actively discovers them.</p>"
+},
+"t": "miniature/03_interior/31_24-kilates-the-vault.webp?v=36884e12"
+},
+"interior/24-kilates-the-mine": {
+"f": [
+{
+"v": "foto/03_interior/32_24-kilates-the-mine/00_video.mp4?v=817ea34e",
+"p": "foto/03_interior/32_24-kilates-the-mine/00_video.poster.webp?v=5e45023f"
+},
+"foto/03_interior/32_24-kilates-the-mine/01.webp?v=f152d4f2",
+"foto/03_interior/32_24-kilates-the-mine/02.webp?v=36a0a8dd",
+"foto/03_interior/32_24-kilates-the-mine/03.webp?v=a907bea4",
+"foto/03_interior/32_24-kilates-the-mine/04.webp?v=6a60af57",
+"foto/03_interior/32_24-kilates-the-mine/05.webp?v=437a103c",
+"foto/03_interior/32_24-kilates-the-mine/06.webp?v=82b29b4b",
+"foto/03_interior/32_24-kilates-the-mine/07.webp?v=f791aff7",
+"foto/03_interior/32_24-kilates-the-mine/08.webp?v=ef8f1362",
+"foto/03_interior/32_24-kilates-the-mine/09.webp?v=e56f3d4f",
+"foto/03_interior/32_24-kilates-the-mine/10.webp?v=fdd76294"
+],
+"x": {
+"title": "24 Kilates - The Mine",
+"place": "Bangkok, Thailand, 2018",
+"sub": "Retail",
+"tags": [],
+"meta": [
+[
+"Location",
+"Bangkok, Thailand"
+],
+[
+"Typology",
+"Experiential Retail"
+],
+[
+"Area",
+"150 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>24-carat gold is what represents the brand’s essence and identity. Their first Asian concept store 24K The Vault, is characterized as an exclusive golden treasury filled with safes and safety boxes that invite the customer to discover products that are showcased as unique and valuable treasures. Every treasure must be extracted from somewhere so this time around it was time to go back to the roots.</p><p>24K The Mine is an experience of descending deep into the mines where these treasures are unearthed and produced. Deep in the bowels of the gold mine, the customer can hunt and discover unique custom products the same way a miner would for precious gold and gems. Nestled between the raw gold, the shafts, and the mine carts, the customer can shop and explore the unique selection embedded inside.</p>"
+},
+"t": "miniature/03_interior/32_24-kilates-the-mine.webp?v=e90fe3fe"
+},
+"interior/24-kilates-the-clockwork": {
+"f": [
+{
+"v": "foto/03_interior/33_24-kilates-the-clockwork/00_video.mp4?v=698f9984",
+"p": "foto/03_interior/33_24-kilates-the-clockwork/00_video.poster.webp?v=9abffd3e"
+},
+"foto/03_interior/33_24-kilates-the-clockwork/01.webp?v=474a9637",
+"foto/03_interior/33_24-kilates-the-clockwork/02.webp?v=b8046c3e",
+"foto/03_interior/33_24-kilates-the-clockwork/03.webp?v=767e1b0a",
+"foto/03_interior/33_24-kilates-the-clockwork/04.webp?v=f0064662",
+"foto/03_interior/33_24-kilates-the-clockwork/05.webp?v=4afbb932",
+"foto/03_interior/33_24-kilates-the-clockwork/06.webp?v=12b5ac15"
+],
+"x": {
+"title": "24 Kilates - The Clockwork",
+"place": "Bangkok, Thailand, 2019",
+"sub": "Retail",
+"tags": [],
+"meta": [
+[
+"Location",
+"Bangkok, Thailand"
+],
+[
+"Typology",
+"Experiential Retail"
+],
+[
+"Area",
+"1500 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>The Clockwork, a four-story flagship store in Bangkok’s vibrant Thonglor district, is a bold expression of luxury, complexity, and precision. Designed as a colossal robotic mechanism, it showcases limited-edition sneakers and apparel through meticulously crafted spaces. The design mirrors the intricacy of watch gears, enhanced with 24-carat gold accents and a striking facade. A large transparent screen, resembling a watch case or vault door, projects brand content, blending innovation with visual impact.</p><p>The ground floor pulses with energy, featuring sneaker displays and a live DJ, while upper levels house clothing and exhibitions. The store’s mechanical aesthetic and hybrid elements create a dynamic and immersive experience.</p><p>At External Reference, we embrace challenges with passion and discipline, crafting innovative designs that redefine architectural boundaries, as exemplified by The Clockwork.</p>"
+},
+"t": "miniature/03_interior/33_24-kilates-the-clockwork.webp?v=8252727a"
+},
+"interior/deportienda": {
+"f": [
+"foto/03_interior/34_deportienda/01.webp?v=19ec806d",
+"foto/03_interior/34_deportienda/02.webp?v=07e6fdf4",
+"foto/03_interior/34_deportienda/03.webp?v=536b4416",
+"foto/03_interior/34_deportienda/04.webp?v=933ec48e"
+],
+"x": {
+"title": "Deportienda",
+"place": "Abanca-Riazor Stadium, A Coruña, Spain, 2026",
+"sub": "Retail",
+"tags": [],
+"meta": [
+[
+"Location",
+"Abanca-Riazor Stadium, A Coruña, Spain"
+],
+[
+"Typology",
+"Retail"
+],
+[
+"Area",
+"250 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>Deportienda at Abanca-Riazor Stadium transforms the official RC Deportivo de La Coruña store into an immersive retail space shaped by the energy of the club’s fans and the Atlantic landscape of A Coruña. A sculptural wave runs through the 250 m² interior, creating a continuous spatial experience that connects the “Onda Branca” with the movement and force of the ocean. The design treats the wave as both architecture and identity.</p><p>Made of 155 modules in recyclable PETG and produced through largeformat robotic 3D printing, the installation becomes the central element of the store, combining digital fabrication, sports culture, and local references. Modular furniture allows the space to adapt to different product categories, matchday crowds, seasonal activations, and changing retail configurations.</p><p>PureTech coatings help capture airborne pollutants and improve indoor air quality, while an artificial intelligence system developed by Noumena uses anonymous computer-vision data to analyze visitor flows, behaviors, and areas of interest, continuously optimizing the spatial and commercial experience. The result is a living retail environment that connects the identity of Deportivo, its supporters, and the city through material innovation, data, and Sustainability and technology are the Atlantic landscape. embedded into the architecture.</p>"
+},
+"t": "miniature/03_interior/34_deportienda.webp?v=1bc80d81"
+},
+"interior/bar-a-store": {
+"f": [
+"foto/03_interior/35_bar-a-store/01.webp?v=a46020d1",
+"foto/03_interior/35_bar-a-store/02.webp?v=933540e6",
+"foto/03_interior/35_bar-a-store/03.webp?v=e122c16a"
+],
+"x": {
+"title": "Barça Store",
+"place": "Camp Nou, Barcelona, Spain, 2023",
+"sub": "Retail",
+"tags": [],
+"meta": [
+[
+"Location",
+"Camp Nou, Barcelona, Spain"
+],
+[
+"Typology",
+"Experiential Retail"
+],
+[
+"Area",
+"1650 m2"
+],
+[
+"Status",
+"Under construction"
+]
+],
+"body": "<p>Espai Botiga Barça at Camp Nou adapts to the rhythm of the stadium, operating in peak mode on match days to manage large crowds and maximize activity, and in off-peak mode to offer a more relaxed shopping experience. The store guides fans through an immersive journey inspired by a player’s match day, moving from training and the locker room to the anticipation of the stadium and a final celebration of FC Barcelona’s victories.</p><p>Each zone translates a moment of the match into a retail setting, allowing visitors to feel closer to the team’s rituals and emotions. The training area introduces the club’s effort and values, while the locker room creates a sense of preparation and belonging. The warm-up section builds tension before the stadium area recreates the energy of the crowd and the intensity of the game. The final celebration space turns iconic victories into a shared memory, connecting fans with FC Barcelona through movement, storytelling, and product discovery.</p>"
+},
+"t": "miniature/03_interior/35_bar-a-store.webp?v=8cf9b97d"
+},
+"interior/la-monumental": {
+"f": [
+"foto/03_interior/36_la-monumental/01.webp?v=c66b1c8e",
+"foto/03_interior/36_la-monumental/02.webp?v=6ac24a72",
+"foto/03_interior/36_la-monumental/03.webp?v=0d59d22f"
+],
+"x": {
+"title": "La Monumental",
+"place": "Barcelona, Spain, 2020",
+"sub": "Retail",
+"tags": [],
+"meta": [
+[
+"Location",
+"Barcelona, Spain"
+],
+[
+"Typology",
+"Cultual & Retail Center Masterplan"
+],
+[
+"Area",
+"22 000 m2"
+],
+[
+"Status",
+"Concept design proposal"
+]
+],
+"body": "<p>The Monumental building project transforms a former bull arena into a vibrant cultural center and shopping complex, blending historical preservation with innovative design. The original structure is preserved, maintaining its historical integrity, while a modern architectural element is suspended within the arena, creating a striking focal point. This new structure houses exhibition spaces celebrating the arena’s history and commercial areas offering a unique shopping experience.</p><p>At the arena’s base, a covered green area adds an inviting touch, enhancing the venue’s charm. The space between the new and old structures accommodates temporary commercial zones, providing opportunities for showcasing emerging brands and leveraging the arena’s distinctive layout. This project masterfully balances the old and new, creating a destination that honors its historical roots while embracing modern possibilities for cultural and commercial engagement.</p>"
+},
+"t": "miniature/03_interior/36_la-monumental.webp?v=59c25c56"
+},
+"interior/ducati": {
+"f": [
+"foto/03_interior/37_ducati/01.webp?v=4bdb82e5",
+"foto/03_interior/37_ducati/02.webp?v=0fd2a9df",
+"foto/03_interior/37_ducati/03.webp?v=359e11cf",
+"foto/03_interior/37_ducati/04.webp?v=46cc384f"
+],
+"x": {
+"title": "Ducati",
+"place": "worldwide, 2022",
+"sub": "Retail",
+"tags": [],
+"meta": [
+[
+"Location",
+"worldwide"
+],
+[
+"Typology",
+"General Retail Concept"
+],
+[
+"Area",
+"500 m2"
+],
+[
+"Status",
+"Concept design proposal"
+]
+],
+"body": "<p>Casa Ducati embodies modern heritage, race DNA, and Italian craftsmanship in a scalable layout. Its design is structured into five key areas: The «Tunnel», inspired by aerodynamic wind galleries, showcases Ducati’s history. The «Cuore Ducati» features Italian-designed furniture and a display table, presenting a special creation like an art exhibit. The «Hall of Fame» highlights top motorcycles on modular ramps, accompanied by matching apparel and accessories.</p><p>The «Racing Corner» displays iconic MotoGP bikes, followed by best-selling models showcased on a thin red carpet. The «Ducati Wall» presents exclusive brand products. Materials and colors red, black, gray, and the Italian tricolor reflect Ducati’s identity. Casa Ducati, designed by External Reference, celebrates the brand’s legacy while creating a global showcase for its stores.</p>"
+},
+"t": "miniature/03_interior/37_ducati.webp?v=9b2e8ac1"
+},
+"interior/jane-winestore": {
+"f": [
+{
+"v": "foto/03_interior/38_jane-winestore/00_video.mp4?v=1b9f3fbd",
+"p": "foto/03_interior/38_jane-winestore/00_video.poster.webp?v=fdfa12ac"
+},
+"foto/03_interior/38_jane-winestore/01.webp?v=c2e1c977",
+"foto/03_interior/38_jane-winestore/02.webp?v=3acd42f8"
+],
+"x": {
+"title": "Jane Winestore",
+"place": "Tarragona, Spain, 2019",
+"sub": "Retail",
+"tags": [],
+"meta": [
+[
+"Location",
+"Tarragona, Spain"
+],
+[
+"Typology",
+"Retail"
+],
+[
+"Area",
+"700 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>Since 1944 Jane Group has been one of the main liquor stores in Tarragona. In 1980 they settled in a large area of 700 m2 in the KM1187 between El Vendrell and Comarruga, a place that Carmelo Zappulla, CEO of External Reference and Chu Uroz transformed in 2019 into a modern liquor store that will give a turn to this brand of trajectory.</p>"
+},
+"t": "miniature/03_interior/38_jane-winestore.webp?v=865d2f91"
+},
+"interior/undercover-brothers-offices": {
+"f": [
+"foto/03_interior/39_undercover-brothers-offices/01.webp?v=4129cadc",
+"foto/03_interior/39_undercover-brothers-offices/02.webp?v=63e4ca28",
+"foto/03_interior/39_undercover-brothers-offices/03.webp?v=2cc91796",
+"foto/03_interior/39_undercover-brothers-offices/04.webp?v=c4fa0305",
+"foto/03_interior/39_undercover-brothers-offices/05.webp?v=6c5bb759",
+"foto/03_interior/39_undercover-brothers-offices/06.webp?v=98e4004e",
+"foto/03_interior/39_undercover-brothers-offices/07.webp?v=1929691b",
+"foto/03_interior/39_undercover-brothers-offices/08.webp?v=a509fe5b",
+"foto/03_interior/39_undercover-brothers-offices/09.webp?v=10186b63",
+"foto/03_interior/39_undercover-brothers-offices/10.webp?v=198ebf0c",
+"foto/03_interior/39_undercover-brothers-offices/11.webp?v=7405cb39",
+"foto/03_interior/39_undercover-brothers-offices/12.webp?v=35720c0c"
+],
+"x": {
+"title": "Undercover Brothers Offices",
+"place": "Index Tower, Dubai, UAE, 2025",
+"sub": "Corporate",
+"tags": [],
+"meta": [
+[
+"Location",
+"Index Tower, Dubai, UAE"
+],
+[
+"Typology",
+"Office"
+],
+[
+"Area",
+"1680 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>The executive office for Undercover Brothers reimagines the workspace as a fluid sculptural environment. A continuous monochromatic interior features curved ceiling forms that integrate lighting and flow into the floor, framing a built-in digital screen. This uninterrupted spatial gesture creates a dynamic yet refined atmosphere that enhances focus and presence.</p><p>The material palette, subtle yet sophisticated, ensures a cohesive aesthetic that accentuates the play of light and form. Enclosed offices feature floor-to-ceiling glazing, maximizing views of the Dubai skyline while maintaining transparency and connectivity. Every element is crafted to balance functionality and elegance, creating a workspace that feels both contemporary and serene, embodying a sense of fluidity and precision.</p>"
+},
+"c": [
+"foto/03_interior/39_undercover-brothers-offices/construction/01.webp?v=a513aaec",
+"foto/03_interior/39_undercover-brothers-offices/construction/02.webp?v=a92675af",
+"foto/03_interior/39_undercover-brothers-offices/construction/03.webp?v=cee45fac",
+"foto/03_interior/39_undercover-brothers-offices/construction/04.webp?v=ee68b039",
+"foto/03_interior/39_undercover-brothers-offices/construction/05.webp?v=693bfa4b"
+],
+"t": "miniature/03_interior/39_undercover-brothers-offices.webp?v=cfb50d80"
+},
+"interior/casa-sayrach-principal-office": {
+"f": [
+"foto/03_interior/40_casa-sayrach-principal-office/01.webp?v=59e487ff",
+"foto/03_interior/40_casa-sayrach-principal-office/02.webp?v=f116c2d4",
+"foto/03_interior/40_casa-sayrach-principal-office/03.webp?v=1391b7a5",
+"foto/03_interior/40_casa-sayrach-principal-office/04.webp?v=74824f08",
+"foto/03_interior/40_casa-sayrach-principal-office/05.webp?v=7ff7b8aa",
+"foto/03_interior/40_casa-sayrach-principal-office/06.webp?v=75c7c528",
+"foto/03_interior/40_casa-sayrach-principal-office/07.webp?v=b7e7e91d",
+"foto/03_interior/40_casa-sayrach-principal-office/08.webp?v=4ebe6e1c",
+"foto/03_interior/40_casa-sayrach-principal-office/09.webp?v=3ee21d2f",
+"foto/03_interior/40_casa-sayrach-principal-office/10.webp?v=c1dba251",
+"foto/03_interior/40_casa-sayrach-principal-office/11.webp?v=ee5a1f1c",
+"foto/03_interior/40_casa-sayrach-principal-office/12.webp?v=d1de87e3",
+"foto/03_interior/40_casa-sayrach-principal-office/13.webp?v=7f842f93"
+],
+"x": {
+"title": "Casa Sayrach Principal Office",
+"place": "Barcelona, Spain, 2020",
+"sub": "Corporate",
+"tags": [],
+"meta": [
+[
+"Location",
+"Barcelona, Spain"
+],
+[
+"Typology",
+"Office Club"
+],
+[
+"Area",
+"360 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>Casa Sayrach, modernist icon in Barcelona designed by Manuel Sayrach in 1918, inspired the Sayrach Principal Office Club by External Reference. The project transforms the main floor into a collaborative workspace, blending organic architecture, parametric furniture, sustainability, artisanship, and advanced technology, creating a contemporary environment that celebrates creativity, innovation, history, and design.</p><p>While the renovation preserves the original structure and restores the historic fabric, it also introduces a contemporary architectural language. New elements enter into dialogue with the existing architecture, producing a careful tension between proximity and contrast. The project is an exploration of the relationship between organic forms, digital processes, and fabrication. Drawing on the study of natural structures, parametric design was used as a way of translating certain biological logics into architectural and furniture elements. The project offers a platform to leverage digital tools as a space to explore forms, material, and spatial atmosphere.</p>"
+},
+"c": [
+"foto/03_interior/40_casa-sayrach-principal-office/construction/01.webp?v=c560fec5",
+"foto/03_interior/40_casa-sayrach-principal-office/construction/02.webp?v=75b6f6e9",
+"foto/03_interior/40_casa-sayrach-principal-office/construction/03.webp?v=623bd287",
+"foto/03_interior/40_casa-sayrach-principal-office/construction/04.webp?v=de2a1b39",
+"foto/03_interior/40_casa-sayrach-principal-office/construction/05.webp?v=81a3fd2f",
+"foto/03_interior/40_casa-sayrach-principal-office/construction/06.webp?v=82ae6f2f",
+"foto/03_interior/40_casa-sayrach-principal-office/construction/07.webp?v=112fbe3d",
+"foto/03_interior/40_casa-sayrach-principal-office/construction/08.webp?v=16679128"
+],
+"t": "miniature/03_interior/40_casa-sayrach-principal-office.webp?v=e2777c82"
+},
+"interior/corporate-office-spaces-confidential": {
+"f": [],
+"x": {
+"title": "Corporate Office Spaces - Confidential",
+"sub": "Corporate",
+"tags": [],
+"meta": [],
+"place": "",
+"body": ""
+},
+"lock": {
+"s": "ZCaHnih31SOtW0J9dHp7dw==",
+"i": "RoU0lfLSmNS9+peZ",
+"d": "nNbp3Zd7913HjQoINNaAnmfOF6QtSHj7IyHQ8uMxSHTCc/O3srg4Lm3V9OSQlS7xtEKBpEYmTXPKD3y4BeA6ihfKvf2WTo/j89hBc+fPSvBscxBErhR4up6dL3vqhsFnlsp0KupP4cx3Fdxqg4g6+grtKdj2uI0LItl5sbM68/EsCGEbM9M/cJVknLDIYjuHah7Y3LPEINsQjtu/JGgNrK+5R481qJlWMnmF7zdVvhsKOt3XweKiWqrmiUKL+mylYOMczrSivj8pyiwJyrtkQrIEFMVPNnO3pP93xQRCe62ltKbe/7DXgPn/hBG3OV9DECdjuJp9Qs1u3/s5fij5yYEj/Vx2Dokg3IQEVKT0FXhV0oi2j0gMArhPERxQnsl7IUuBjfMfTSHBnc3MwAyIsf/T786V+3j2zGwwDbkug6BBLX1qOMOEXTHiHB4nJ1vyTsl8p6tjinUp+QY7gWL1vKd//YuEQsQoNhIIa4Lau377S6pvtkNRXd5md06/u2/YO3UTuUG8J2obnlDAdi6wMan8F6N6qdCNhfxd513TsylYda99N9l3yrrqEbr8QjdgENW+JaJxVG3fsjQr1P2ll1zqQEYHe0X0IbobrT49fV9hrmVXDZezvYs3VjhdOSs22hlh+dOKV5GwfMDrUUU2GzcpUmoizvAKHXWDIfZ7zC/BYw/CICD6v6rlzAX0ifcVKa9LbFvoNIBvO8exrcfPWf/YZxXQKSLa1pPQo3SWhjUXqgrqBNQ8jpRiYitLgtHgNVv79SKQmoWOhaQrWnAoCncKB9q/Aa5+P98eBP7wWiq9bBsqEbLeNT643AE/2K+QAc8/g8b64UwN95N9Km4yKBSlw+kgmd4vv9EZLSJl4V9OkvsvmrkfC1SDYQGx6LfTRqZYHpZ+l+Dq3Q6ToWj14S9pCI+88wRPbWkreW0Ko1v3w7e7WDLo7mEnEBDdEB7ECp9MoRmqL+3wgsuDomB3mdE+auPQTllqyvqUQsp+H6VsPuGsHH2KgdIj+X8oQRnMDsWJ5bOeLdhhVJy4PmYpSPCqdrebVeJOM7+FHsUKhrCf1Jc84UBJkS4/uT3ZeI654uxpZGhCua+//7wa+8nhp/Hsw8BbCuPZYCw11V8cqFNMImqfSZUhWGwmsF7bW7GlXuDylCn/7qvo5YZkOe232nijwc7DbPTCp4XHfwWvChVhO6+2eN+P+j/h0/wUHz+2wT3rY892f/NaDCg1WGNRsn4DJgD7fjvvYLmN5zuzTHlg2UKRzafmDkRedIa5hnK1OWUFe44RXgM4o4ir30aK1rIFB1HSK1JorxJa8G0Jp6JqS7KF1PzeBzGiiOfFRR6gekJSdxYxCXw/1C1m9/VPg1o8QYNlmMyytIvxEsoJuBWJ3MrrvKJTtFx0r4rACVZZpSXCXE3KAgdOdxojCYPuOdjfvQihvE0lolfFgZtmKgE087xaHmR81a2UXNzQUOiiASgxHBER4U3IooNmkiwA00WA4eSFpdXBEA2E004zRieNgYbGRokFZLiZejdA1zF06v4+eXorUZn4qp3MH4+vmrGWc7bXgPadocfPxTbCakz+o70dD9PnxVeWtXcOsTRaaSiUx3y1+iEdJPhu4PWkIKIVxyIH7/SAES6tdS/xgXlgprKKKiAfDdG4yk2RenoyoKcg5WZNOYCZdD8HWsgPU4HGSu2cxu1lddMrb+ZZIPaZ2+/uCcjGi/aE1ismJshJIXftD1VQJ/Lo5Jgj1YMFPn2s7ME2+tPDl6pEV8F9YIlK0odsFxQzKKPi7qC4ZiwbxbZYmFzDme/Z6TKRl9Obv1tRuI8yUd7yKgqNtY6LhnLCXZmIKOF6sNlJZU6eZM9ehXnP6pY3U7nL8hv6xgSGdhpjOyfV0qfHuouT9Y5x9YYpcl7TTrD3/NUdMGhxe2cgSC42sQq3dJl5hYFxAkoUfign/geavA0gy17Xg9NeeQpVUm5cmMAM9tguQygfcckiBj2kLScv6IyxQpwA6QDZJ2gHlrQNSO29NzG+068Vt9bJtKij3VE8jetj4sWf+b7fkDENLKp5f6MVBYf9S8qGfZLldA+0/iVyV8ELZQckkmdiyGOMR8KqiY8a+pidS4MRUyOHTabap+0Fr4ul/rsY7ZvMz0+JZGAFWcuHG3l7koMkdj7tLwAyjnS/siyQxzrZ56FPl4iJCQNgl/GxW7LxZLemAKUxvS+mFJ1TF69tDckxpzxv9lmH/MzyaR0mFc+1QL7t5TeNF3xkaycSXlvEcsALDMWH5SO5dELWyo1Q9DiyvVVSx9Dj4wGfuQhy8LtVFZbqYNaW3yqgyxiBSxkn1Pjg7qDblqlCxZUjwaQrzkxNrw8LmURbB5+qiTMqku3urCjzlgzh+hBUuFeF5F/43VVy2nb1mWUNqjJUIz+HD9HTZu+uEKjMqDW5B3u9xBGsCDnkH5IsOqqIPNCKeX3AXPYt/b7J/ILFQiUZaFc+jLwgfLptaxxix90t8uZSrPOrly6sDOj0gqaoqLgESMMt4XHvFHLJj/oU7MLKqoJRi8U0Yp0O7A=="
+},
+"t": "miniature/03_interior/41_corporate-office-spaces-confidential__locked.webp?v=7e4a2a20"
+},
+"interior/vicio-office": {
+"f": [
+"foto/03_interior/42_vicio-office/01.webp?v=feb7e757",
+"foto/03_interior/42_vicio-office/02.webp?v=c87bd2c5",
+"foto/03_interior/42_vicio-office/03.webp?v=3d4ccc03",
+"foto/03_interior/42_vicio-office/04.webp?v=bd7cffab",
+"foto/03_interior/42_vicio-office/05.webp?v=bd09076e",
+"foto/03_interior/42_vicio-office/06.webp?v=0a4ef832"
+],
+"x": {
+"title": "Vicio Office",
+"place": "Barcelona, Spain, 2023",
+"sub": "Corporate",
+"tags": [],
+"meta": [
+[
+"Location",
+"Barcelona, Spain"
+],
+[
+"Area",
+"1200 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>This project transforms a former theater into a bold, modern office space reflecting VICIO’s youthful energy. Designed by Carmelo Zappulla and External Reference, the workspace fosters creativity, collaboration, and spontaneity. The entrance, inspired by VICIO’s restaurants, immerses visitors in the brand’s world. A cozy café welcomes guests, leading to the dynamic Playground—an interactive hub featuring sliding elements and a DJ station.</p><p>Surrounding it, elevated work areas turn employees into «actors» within this innovative setting. Former theater statues have been reimagined, while side balconies now function as connecting corridors. Meeting rooms, management offices, and administrative spaces complete the layout. A sleek white palette, accented by VICIO’s signature red, neon lights, and bold graphics, creates a playful yet professional atmosphere, embodying the brand’s spirit.</p>"
+},
+"t": "miniature/03_interior/42_vicio-office.webp?v=0af80bd6"
+},
+"interior/fura-dels-baus-barcelona": {
+"f": [
+"foto/03_interior/43_fura-dels-baus-barcelona/01.webp?v=b1350b97",
+"foto/03_interior/43_fura-dels-baus-barcelona/02.webp?v=2d7b5676",
+"foto/03_interior/43_fura-dels-baus-barcelona/03.webp?v=a0ae32c5",
+"foto/03_interior/43_fura-dels-baus-barcelona/04.webp?v=7492354f"
+],
+"x": {
+"title": "Fura Dels Baus Barcelona",
+"place": "Barcelona, Spain, 2015",
+"sub": "Corporate",
+"tags": [],
+"meta": [
+[
+"Location",
+"Barcelona, Spain"
+],
+[
+"Area",
+"250 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>La Fura dels Baus, a Spanish theatrical group, is known for its boundary-breaking performances that immerse the audience. Their office is designed as a biomorphic, luminous “stomach” that digests ideas, blurring the lines between acting and working. The space accommodates meetings, exhibitions, and performances, with an exterior area for storage and private meetings.</p><p>At its core is Meteorite, a glass and steel structure inspired by pallasite meteors. It houses 21 transparent capsules cultivating microalgae like Chlorella Vulgaris and Synechocystis 6803, which generate oxygen and absorb CO₂—producing 10 liters of oxygen per day, 8-10 times more than a conifer forest.</p><p>Created using computational design and traditional Murano glassblowing, Meteorite was presented at HOST Milano 2017, showcasing algae’s gastronomic potential with chef Graziano Prest.</p>"
+},
+"t": "miniature/03_interior/43_fura-dels-baus-barcelona.webp?v=b1546d20"
+},
+"interior/spanish-pavilion-dubai-expo": {
+"f": [
+{
+"v": "foto/03_interior/44_spanish-pavilion-dubai-expo/00_video.mp4?v=71079116",
+"p": "foto/03_interior/44_spanish-pavilion-dubai-expo/00_video.poster.webp?v=8a313200"
+},
+"foto/03_interior/44_spanish-pavilion-dubai-expo/01.webp?v=ed94e225",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/02.webp?v=281e233c",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/03.webp?v=1feccd19",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/04.webp?v=160e78db",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/05.webp?v=794fe9f5",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/7.webp?v=313d42a4",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/9.webp?v=de3d719e",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/10.webp?v=1ccfd8b7"
+],
+"x": {
+"title": "Spanish Pavilion, Dubai Expo",
+"place": "Dubai, UAE, 2021",
+"sub": "Expo & Pavilions",
+"tags": [],
+"meta": [
+[
+"Location",
+"Dubai, UAE"
+],
+[
+"Typology",
+"National Pavilion"
+],
+[
+"Area",
+"2300 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>The Spanish Pavilion at Expo Dubai 2020 presented Spain’s vision for sustainability through an immersive forest-like environment. Organized around biodiversity, resource balance, and collective intelligence, the pavilion combined interactive installations and educational displays to highlight innovation in ecology, food systems, and renewable technologies.</p><p>The visitor journey began in the lower gallery, where sustainability became a sequence of spatial experiences. Marine landscapes, microalgae incubators, recreated forests, smart agriculture, renewable energy models, and connected territories showed Spain’s research and applied solutions. Interactive floors, caustic projections, holograms, and audiovisual content created a playful way to engage with complex topics. The “Tree of Balance” formed the emotional core of the route, responding to each visitor’s answers and making sustainable behaviour visible through a living, changing symbol.</p>"
+},
+"c": [
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/01.webp?v=6e97d1f6",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/02.webp?v=b5bd689e",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/03.webp?v=7d931f09",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/04.webp?v=ff9a2ad8",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/05.webp?v=20cadda0",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/06.webp?v=790cca6e",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/07.webp?v=3f3939cc",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/08.webp?v=ce1248dd",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/09.webp?v=401b1cee",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/10.webp?v=cb067429",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/11.webp?v=d1b04787",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/12.webp?v=f1949a88",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/13.webp?v=ec747b0b",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/14.webp?v=9926e22f",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/15.webp?v=192cdac1",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/16.webp?v=48605ad5",
+"foto/03_interior/44_spanish-pavilion-dubai-expo/construction/17.webp?v=a61ed42e"
+],
+"t": "miniature/03_interior/44_spanish-pavilion-dubai-expo.webp?v=3b7caf47"
+},
+"interior/expo-2020-dubai-menasa-emirati-design-platform": {
+"f": [
+{
+"v": "foto/03_interior/45_expo-2020-dubai-menasa-emirati-design-platform/00_video.mp4?v=6429384d",
+"p": "foto/03_interior/45_expo-2020-dubai-menasa-emirati-design-platform/00_video.poster.webp?v=7dfa9183"
+},
+"foto/03_interior/45_expo-2020-dubai-menasa-emirati-design-platform/01.webp?v=73efbeae",
+"foto/03_interior/45_expo-2020-dubai-menasa-emirati-design-platform/02.webp?v=e5f0a82d",
+"foto/03_interior/45_expo-2020-dubai-menasa-emirati-design-platform/03.webp?v=db93cce9"
+],
+"x": {
+"title": "Expo 2020 Dubai Menasa, Emirati Design Platform",
+"place": "Dubai, UAE, 2021",
+"sub": "Expo & Pavilions",
+"tags": [],
+"meta": [
+[
+"Location",
+"Dubai, UAE"
+],
+[
+"Typology",
+"Art installation for exhibition"
+],
+[
+"Curated By",
+"Samer Yamani"
+],
+[
+"Area",
+"13 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>MENASA is a design platform showcasing over 40 local and international designers, telling stories from the UAE through exclusive collections. A result of the collaboration between Rami Al-Ali and External Reference, the 13-meter installation next to Al Wasl Plaza features organic lines of sound that capture visitors attention.</p><p>The sculpture integrates digital fabrication with traditional Emirati craftsmanship. Made from PLA, a biopolymer derived from renewable sources, it is partially covered with natural palm fibers, Talli (traditional embroidery), Sadu (Bedouin weaving) and hand-worked cotton fishing nets, crafted to haute couture standards. The installation serves as the manifesto of the projects selected by MENASA for Expo Dubai 2020, running from October 2021 to March 2022.</p>"
+},
+"t": "miniature/03_interior/45_expo-2020-dubai-menasa-emirati-design-platform.webp?v=71c6b041"
+},
+"interior/spanish-pavilion-yeosu-expo": {
+"f": [
+{
+"v": "foto/03_interior/46_spanish-pavilion-yeosu-expo/00_video.mp4?v=5233e2ec",
+"p": "foto/03_interior/46_spanish-pavilion-yeosu-expo/00_video.poster.webp?v=745fdd88"
+},
+"foto/03_interior/46_spanish-pavilion-yeosu-expo/01.webp?v=f380217b",
+"foto/03_interior/46_spanish-pavilion-yeosu-expo/02.webp?v=e2e5911a",
+"foto/03_interior/46_spanish-pavilion-yeosu-expo/03.webp?v=d70e2b29",
+"foto/03_interior/46_spanish-pavilion-yeosu-expo/04.webp?v=c184d2fa",
+"foto/03_interior/46_spanish-pavilion-yeosu-expo/05.webp?v=a9e67362",
+"foto/03_interior/46_spanish-pavilion-yeosu-expo/06.webp?v=94a2d794",
+"foto/03_interior/46_spanish-pavilion-yeosu-expo/07.webp?v=d48fbc71",
+"foto/03_interior/46_spanish-pavilion-yeosu-expo/08.webp?v=41dd49ec",
+"foto/03_interior/46_spanish-pavilion-yeosu-expo/09.webp?v=8b8a8d7f"
+],
+"x": {
+"title": "Spanish Pavilion, Yeosu Expo",
+"place": "Yeosu, South Korea, 2012",
+"sub": "Expo & Pavilions",
+"tags": [],
+"meta": [
+[
+"Location",
+"Yeosu, South Korea"
+],
+[
+"Typology",
+"Exhibition"
+],
+[
+"Area",
+"1000 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>At Expo Yeosu 2012, Spain presented “Spain Explores,” an exhibition celebrating its maritime exploration and scientific research. Through a sequence of immersive spaces, from historic sea routes to a deep ocean installation, the pavilion transformed nautical discoveries into a sensory experience while highlighting Spain’s commitment to ocean research and sustainability.</p><p>The exhibition unfolds in four stages, guiding visitors from cartographic routes to the depths of the ocean. The central narrative links Columbus, Malaspina, and the Malaspina 2010 expedition, showing how exploration evolved from navigation to scientific research. In the Deep Ocean space, water samples collected at 5,000 meters become the core material of the installation. Their forms recall laboratory tubes and amphorae, creating a glowing abyssal landscape activated by projected water movement. The journey ends with a Dymaxion map that turns scientific data into a visual field of discovery, linking knowledge, memory, and the future of the seas.</p>"
+},
+"c": [
+"foto/03_interior/46_spanish-pavilion-yeosu-expo/construction/01.webp?v=04325b26",
+"foto/03_interior/46_spanish-pavilion-yeosu-expo/construction/02.webp?v=df042e21",
+"foto/03_interior/46_spanish-pavilion-yeosu-expo/construction/03.webp?v=b5e58599",
+"foto/03_interior/46_spanish-pavilion-yeosu-expo/construction/04.webp?v=767edfe6",
+"foto/03_interior/46_spanish-pavilion-yeosu-expo/construction/05.webp?v=336744d9",
+"foto/03_interior/46_spanish-pavilion-yeosu-expo/construction/06.webp?v=726ef8ca",
+"foto/03_interior/46_spanish-pavilion-yeosu-expo/construction/07.webp?v=f0f3853d"
+],
+"t": "miniature/03_interior/46_spanish-pavilion-yeosu-expo.webp?v=97bb1745"
+},
+"interior/bershka-x-lollapalooza": {
+"f": [
+"foto/03_interior/47_bershka-x-lollapalooza/01.webp?v=c9bd3611",
+"foto/03_interior/47_bershka-x-lollapalooza/02.webp?v=1e695c6b",
+"foto/03_interior/47_bershka-x-lollapalooza/03.webp?v=36a5daf0"
+],
+"x": {
+"title": "Bershka X Lollapalooza",
+"place": "Paris, France, 2022",
+"sub": "Expo & Pavilions",
+"tags": [],
+"meta": [
+[
+"Location",
+"Paris, France"
+],
+[
+"Typology",
+"Pavilion"
+],
+[
+"Area",
+"115 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>External Reference was commissioned by fashion brand Bershka to design the Bershka Custom House at the Lollapalooza music festival in Paris. The stand upholds the unique identity of the brand: young-minded, bold, and real. The design incorporates a powerful graphic identity with Bershka’s customization technologies in a playful way to create and celebrate the experience of the customer and the brand. The eye-catching installation where Bershka’s newly developed physical-digital collection and their digital mascots Lil’ Kreets, which manifest as 3-meter-tall inflatables, are used as a canvas for the customization features of the collection.</p><p>The stand takes shape from the juxtaposition of the containers together with other primary architectural shapes, which are combined with a bold and colorful palette, drawing the attention of the festival attendees, inviting them to venture into the different zones that Bershka’s Custom House offers.</p><p>The customer journey starts on the ground floor at the customization lab where visitors can create unique designs on the screens. The experience is elevated and immersive when the visitor reaches the first floor which features a 3D Dressing Room Experience where they can try on and visualize themselves wearing digital garments created solely for this festival. The floor also features an art installation that fills the central patio with vibrant coloured fabric hanging from the metal structure for the stand. The rest of the space acts as a lounge where the visitors can hang out, and relax. This pop-up retail project draws attention to the need of innovation and customization in the ever-evolving and fast-changing retail sector.</p>"
+},
+"t": "miniature/03_interior/47_bershka-x-lollapalooza.webp?v=4df02d24"
+},
+"interior/european-union-pavilion": {
+"f": [
+"foto/03_interior/48_european-union-pavilion/01.webp?v=e932ed58",
+"foto/03_interior/48_european-union-pavilion/02.webp?v=2256552f",
+"foto/03_interior/48_european-union-pavilion/03.webp?v=0f9bc418",
+"foto/03_interior/48_european-union-pavilion/04.webp?v=4f5a6c36",
+"foto/03_interior/48_european-union-pavilion/05.webp?v=62c272cb"
+],
+"x": {
+"title": "European Union Pavilion",
+"place": "Guadalajara, México, 2023",
+"sub": "Expo & Pavilions",
+"tags": [],
+"meta": [
+[
+"Location",
+"Guadalajara, México"
+],
+[
+"Typology",
+"Exhibition Pavilion"
+],
+[
+"Area",
+"1,130 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>For the 2023 Guadalajara International Book Fair, the European Union Pavilion was designed under the theme “Building a Union of Cultures.” Inspired by the New European Bauhaus, it combines geometric forms, cultural spaces, and sustainable materials to create an experiential environment that strengthens ties between the EU, Mexico, and Latin America.</p><p>The pavilion brings together a bookstore, central agora, digital media library, and interactive installation within a cohesive spatial system. Colour and geometry help spatially define each function. A textile roof represents the EU member countries, adding rhythm, identity, and warmth to the interior.</p><p>Traditional sarape fabric creates a direct link with Mexican craft, while 3D-printed plants made from recycled plastic and PURE.TECH introduce a technological layer that absorbs CO₂. Designed with circularity in mind, most materials were planned for reuse or recycling.</p>"
+},
+"t": "miniature/03_interior/48_european-union-pavilion.webp?v=9ac2a979"
+},
+"interior/braga-fc-museum": {
+"f": [
+"foto/03_interior/49_braga-fc-museum/01.webp?v=459e4952",
+"foto/03_interior/49_braga-fc-museum/02.webp?v=a51beba8",
+"foto/03_interior/49_braga-fc-museum/03.webp?v=9d625fb5",
+"foto/03_interior/49_braga-fc-museum/04.webp?v=e4373c51",
+"foto/03_interior/49_braga-fc-museum/05.webp?v=1ff0e17f",
+"foto/03_interior/49_braga-fc-museum/06.webp?v=dc397acc",
+"foto/03_interior/49_braga-fc-museum/07.webp?v=6fcad005",
+"foto/03_interior/49_braga-fc-museum/08.webp?v=4e9c7911",
+"foto/03_interior/49_braga-fc-museum/09.webp?v=49979d22",
+"foto/03_interior/49_braga-fc-museum/10.webp?v=6596dd01",
+"foto/03_interior/49_braga-fc-museum/11.webp?v=e82fe756",
+"foto/03_interior/49_braga-fc-museum/12.webp?v=e1812c00",
+"foto/03_interior/49_braga-fc-museum/13.webp?v=f8c75412",
+"foto/03_interior/49_braga-fc-museum/14.webp?v=b14ffc2e",
+"foto/03_interior/49_braga-fc-museum/15.webp?v=cbd50748"
+],
+"x": {
+"title": "Braga FC Museum",
+"place": "Braga, Portugal, 2023",
+"sub": "Museum & Exhibition",
+"tags": [],
+"meta": [
+[
+"Location",
+"Braga, Portugal"
+],
+[
+"Typology",
+"Exhibition"
+],
+[
+"Area",
+"2600 m2"
+],
+[
+"Status",
+"Under Construction"
+]
+],
+"body": "<p>The Municipal Stadium of Braga connects nature and city, offering spectators views of the monumental quarry on one side and Braga's cityscape on the other. This fusion of football, nature and urban life sets the stage for the S.C. Braga Museum, which bridges the city's history with the club's legacy.</p><p>The museum invites fans to explore new ways to connect with their team while discovering Braga's evolution. Using the quarry as a central theme, the exhibition intertwines the team's achievements with the city's heritage, creating a unified narrative.</p><p>A standout feature is an immersive experience simulating match-day excitement. Through advanced audiovisual technology, fans can feel the stadium's energy, hearing chants, cheers and even vibrations, deepening their emotional bond with S.C. Braga. This holistic approach unites stadium, city and team in a single fan experience.</p>"
+},
+"t": "miniature/03_interior/49_braga-fc-museum.webp?v=1b5a6b3d"
+},
+"interior/liga-portugal": {
+"f": [
+"foto/03_interior/50_liga-portugal/01.webp?v=b87201ce",
+"foto/03_interior/50_liga-portugal/02.webp?v=2e7df6bf",
+"foto/03_interior/50_liga-portugal/03.webp?v=e9de446b",
+"foto/03_interior/50_liga-portugal/04.webp?v=dd82a0ed"
+],
+"x": {
+"title": "Liga Portugal",
+"place": "Porto, Portugal, 2024",
+"sub": "Museum & Exhibition",
+"tags": [],
+"meta": [
+[
+"Location",
+"Porto, Portugal"
+],
+[
+"Typology",
+"Exhibition"
+],
+[
+"Area",
+"270 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>The concept for the Liga Portugal museum in Porto offers visitors an immersive journey that mirrors a player's experience during a football match. As visitors enter the first space, they are greeted by a tunnel reminiscent of a stadium entrance, where the distant sound of cheering fans fills the air. This builds anticipation as they move towards the main exhibition area, designed to resemble the grandeur of a football stadium itself.</p><p>The next section takes visitors into a locker room setting, where they can explore the history and timeline of the league along with a display of trophies, continuing the feeling of being inside the stadium. Finally, visitors return through a tunnel-like space, symbolising the exit after the match, creating a full-circle experience that captures the essence of a player's journey before, during and after the game.</p>"
+},
+"t": "miniature/03_interior/50_liga-portugal.webp?v=077df171"
+},
+"interior/real-madrid-museum": {
+"f": [
+"foto/03_interior/51_real-madrid-museum/01.webp?v=5674fd82",
+"foto/03_interior/51_real-madrid-museum/02.webp?v=f6cd9a32",
+"foto/03_interior/51_real-madrid-museum/03.webp?v=7f5a9e73",
+"foto/03_interior/51_real-madrid-museum/04.webp?v=fc22d538",
+"foto/03_interior/51_real-madrid-museum/05.webp?v=80119bd0",
+"foto/03_interior/51_real-madrid-museum/06.webp?v=ab083004",
+"foto/03_interior/51_real-madrid-museum/07.webp?v=5296959c",
+"foto/03_interior/51_real-madrid-museum/08.webp?v=d70a2011",
+"foto/03_interior/51_real-madrid-museum/09.webp?v=dc543109",
+"foto/03_interior/51_real-madrid-museum/10.webp?v=6b2f777d",
+"foto/03_interior/51_real-madrid-museum/11.webp?v=a8281d8d"
+],
+"x": {
+"title": "Real Madrid Museum",
+"place": "Madrid, Spain, 2021",
+"sub": "Museum & Exhibition",
+"tags": [],
+"meta": [
+[
+"Location",
+"Madrid, Spain"
+],
+[
+"Typology",
+"Museum & Exhibition"
+],
+[
+"Area",
+"5000 m2"
+],
+[
+"Status",
+"Concept Design Proposal"
+]
+],
+"body": "<p>The project for the exhibition of the new museum is based on the celebration of Real Madrid Football Club, its iconic players and its history.</p><p>The main concept was to transform a didactic journey into a fully interactive experience, where the digital is mixed with the physical through the latest technologies: digital fabrication, projection mapping, inflatable skins, dynamic mechanical displays, kinetic art installations, holograms, immersive rooms and interactive gaming rooms.</p>"
+},
+"t": "miniature/03_interior/51_real-madrid-museum.webp?v=301de0b1"
+},
+"interior/shenzhen-science-museum-main-installation": {
+"f": [
+{
+"v": "foto/03_interior/52_shenzhen-science-museum-main-installation/00_video.mp4?v=a99cc084",
+"p": "foto/03_interior/52_shenzhen-science-museum-main-installation/00_video.poster.webp?v=4486a25d"
+},
+"foto/03_interior/52_shenzhen-science-museum-main-installation/00a_02.webp?v=c3f2e8ca",
+"foto/03_interior/52_shenzhen-science-museum-main-installation/01.webp?v=d3b959cd",
+"foto/03_interior/52_shenzhen-science-museum-main-installation/03.webp?v=879744c0",
+"foto/03_interior/52_shenzhen-science-museum-main-installation/04.webp?v=31af1b8f",
+"foto/03_interior/52_shenzhen-science-museum-main-installation/05.webp?v=c0b11803",
+"foto/03_interior/52_shenzhen-science-museum-main-installation/06.webp?v=a2421441",
+"foto/03_interior/52_shenzhen-science-museum-main-installation/07.webp?v=3ae2773c",
+"foto/03_interior/52_shenzhen-science-museum-main-installation/08.webp?v=519e9902",
+"foto/03_interior/52_shenzhen-science-museum-main-installation/09.webp?v=bb1ff3ba"
+],
+"x": {
+"title": "Shenzhen Science Museum Main Installation",
+"place": "Shenzhen, China, 2020",
+"sub": "Museum & Exhibition",
+"tags": [],
+"meta": [
+[
+"Location",
+"Shenzhen, China"
+],
+[
+"Typology",
+"Museum & Exhibition"
+],
+[
+"Area",
+"6600 m2"
+],
+[
+"Status",
+"Concept Design Proposal"
+]
+],
+"body": "<p>Fractal science reveals a universal geometric matrix that is self-evident throughout nature. We live in a universe of electromagnetic fractal waves: every branch of energy in the universe is fractal, and since everything is energy, everything is self-similar.</p><p>The branching organism is the symbol of the whole of nature, human beings and technology, and of the interconnection between living and artificial elements in the world. Located in the central part of the museum hall, it draws people in and involves visitors in an immersive, interactive experience.</p>"
+},
+"t": "miniature/03_interior/52_shenzhen-science-museum-main-installation.webp?v=e12dec8e"
+},
+"interior/yota-pavilion-ii": {
+"f": [
+"foto/03_interior/53_yota-pavilion-ii/01.webp?v=fa97fbd7",
+"foto/03_interior/53_yota-pavilion-ii/02.webp?v=ce14ed3b",
+"foto/03_interior/53_yota-pavilion-ii/03.webp?v=c5675e53",
+"foto/03_interior/53_yota-pavilion-ii/04.webp?v=73456a88",
+"foto/03_interior/53_yota-pavilion-ii/05.webp?v=1d4629fd",
+"foto/03_interior/53_yota-pavilion-ii/06.webp?v=fdcbe5b7"
+],
+"x": {
+"title": "Yota Pavilion II",
+"place": "Barcelona, Spain, 2014",
+"sub": "Expo & Pavilions",
+"tags": [],
+"meta": [
+[
+"Location",
+"Barcelona, Spain"
+],
+[
+"Typology",
+"Trade-fair Pavilion"
+],
+[
+"Area",
+"200 m2"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>Designed for Yota at the 2014 Mobile World Congress in Barcelona, this booth created a sensory experience through light, music and projections. A topographic ceiling, paired with rhythmic music, captured attention, while an eroded technological landscape below mirrored its design.</p><p>Inside, smooth ribbon-like forms served functional purposes, expanding to showcase devices or contracting for projection areas. The design integrated technical spaces and meeting rooms seamlessly within the flowing structure. The exterior featured a dark, perforated surface that revealed the glowing interior, creating a welcoming plaza where visitors could explore Yota's latest products.</p>"
+},
+"t": "miniature/03_interior/53_yota-pavilion-ii.webp?v=1fa8fc57"
+},
+"interior/expo-2020-dubai-peru-pavilion-exhibition": {
+"f": [
+"foto/03_interior/54_expo-2020-dubai-peru-pavilion-exhibition/00a_02.webp?v=73207e28",
+"foto/03_interior/54_expo-2020-dubai-peru-pavilion-exhibition/01.webp?v=3c3abb5c",
+"foto/03_interior/54_expo-2020-dubai-peru-pavilion-exhibition/03.webp?v=8798a6bd",
+"foto/03_interior/54_expo-2020-dubai-peru-pavilion-exhibition/04.webp?v=afd092db",
+"foto/03_interior/54_expo-2020-dubai-peru-pavilion-exhibition/05.webp?v=ff79c1ae",
+"foto/03_interior/54_expo-2020-dubai-peru-pavilion-exhibition/06.webp?v=be8b7fa7",
+"foto/03_interior/54_expo-2020-dubai-peru-pavilion-exhibition/07.webp?v=85d931ae",
+"foto/03_interior/54_expo-2020-dubai-peru-pavilion-exhibition/08.webp?v=af6daed8",
+"foto/03_interior/54_expo-2020-dubai-peru-pavilion-exhibition/09.webp?v=bcae7120",
+"foto/03_interior/54_expo-2020-dubai-peru-pavilion-exhibition/10.webp?v=01c1ad65"
+],
+"x": {
+"title": "Expo 2020 Dubai Peru Pavilion Exhibition",
+"place": "Dubai, UAE, 2021",
+"sub": "Expo & Pavilions",
+"tags": [],
+"meta": [
+[
+"Location",
+"Dubai, UAE"
+],
+[
+"Typology",
+"EXPO Exhibition"
+],
+[
+"Area",
+"1600 m2"
+],
+[
+"Status",
+"Concept Design Proposal"
+]
+],
+"body": "<p>From the mountains to the coast, from tradition to the present, from Peru to the world. The pavilion is conceived as a holistic learning experience of Peruvian wisdom, formed by partial experiences lived in each room and structured as a journey across the three theme axes of Expo 2020 Dubai.</p><p>Mobility, through the Peruvian people: from the cradle of the Inca civilisation in the mountains to the coast, cradle of the oldest civilisations, and today from Peru to the world, through superfoods and gastronomy. Sustainability, as part of a Peruvian wisdom based on living in harmony with nature. Opportunity, through the promotion of innovation projects, and especially superfoods.</p>"
+},
+"t": "miniature/03_interior/54_expo-2020-dubai-peru-pavilion-exhibition.webp?v=1cf2ca1d"
+},
+"interior/expo-2020-dubai-india-pavilion-exhibition": {
+"f": [
+"foto/03_interior/55_expo-2020-dubai-india-pavilion-exhibition/01.webp?v=26117164",
+"foto/03_interior/55_expo-2020-dubai-india-pavilion-exhibition/02.webp?v=a04e8381",
+"foto/03_interior/55_expo-2020-dubai-india-pavilion-exhibition/03.webp?v=1935f7fb",
+"foto/03_interior/55_expo-2020-dubai-india-pavilion-exhibition/04.webp?v=4364bfee",
+"foto/03_interior/55_expo-2020-dubai-india-pavilion-exhibition/05.webp?v=06956368",
+"foto/03_interior/55_expo-2020-dubai-india-pavilion-exhibition/06.webp?v=0172d991",
+"foto/03_interior/55_expo-2020-dubai-india-pavilion-exhibition/07.webp?v=e94db4d3"
+],
+"x": {
+"title": "Expo 2020 Dubai India Pavilion Exhibition",
+"place": "Dubai, UAE, 2021",
+"sub": "Expo & Pavilions",
+"tags": [],
+"meta": [
+[
+"Location",
+"Dubai, UAE"
+],
+[
+"Typology",
+"EXPO Exhibition"
+],
+[
+"Status",
+"Concept Design Proposal"
+]
+],
+"body": "<p>The project's mission is to showcase India's future, innovation and research by turning a didactic exhibit into a sensory experience that goes to the heart of the visitor.</p><p>The exhibition is defined by a continuous, curved surface that identifies the different topics addressed in the space. Its organic shape produces a fluid connection from one space to the next, carrying the visitor towards an unexpected dimension. To achieve this, the floor is lifted 70 cm with a glass technical pavement floating over a stepped topography, a nod to India's topographic diversity and to its architectural step wells.</p><p>Visitors float over this topography, against a background screen that changes to create dramatic experiences coherent with the topic of each space.</p>"
+},
+"t": "miniature/03_interior/55_expo-2020-dubai-india-pavilion-exhibition.webp?v=651b6bb8"
+},
+"interior/spanish-pavilion-expo-2027-belgrade": {
+"f": [
+"foto/03_interior/56_spanish-pavilion-expo-2027-belgrade/01.webp?v=2bfd74ba",
+"foto/03_interior/56_spanish-pavilion-expo-2027-belgrade/02.webp?v=07b90da1",
+"foto/03_interior/56_spanish-pavilion-expo-2027-belgrade/03.webp?v=202db90a",
+"foto/03_interior/56_spanish-pavilion-expo-2027-belgrade/04.webp?v=b90f0611",
+"foto/03_interior/56_spanish-pavilion-expo-2027-belgrade/05.webp?v=692551b2",
+"foto/03_interior/56_spanish-pavilion-expo-2027-belgrade/06.webp?v=d9e262a6",
+"foto/03_interior/56_spanish-pavilion-expo-2027-belgrade/07.webp?v=bd331753",
+"foto/03_interior/56_spanish-pavilion-expo-2027-belgrade/08.webp?v=63b87a1e",
+"foto/03_interior/56_spanish-pavilion-expo-2027-belgrade/09.webp?v=aa3e597b",
+"foto/03_interior/56_spanish-pavilion-expo-2027-belgrade/10.webp?v=f643fe5b"
+],
+"x": {
+"title": "Spanish Pavilion, Expo 2027 Belgrade",
+"place": "Belgrade, Serbia, 2027",
+"sub": "Expo & Pavilions",
+"tags": [],
+"meta": [
+[
+"Location",
+"Belgrade, Serbia"
+],
+[
+"Typology",
+"National Pavilion"
+],
+[
+"Area",
+"972 m2"
+],
+[
+"Status",
+"Competition Proposal"
+]
+],
+"body": "<p>For Expo 2027 Belgrade, themed \"Play for Humanity: Sport and Music for All\", the Spanish Pavilion shifts the motto from play for to play as: play is not a tool for humanity, but the way we first learn to live together. The project takes the Spanish plaza as its model, nocturnal, multigenerational and festive, where there is no line between those who watch and those who join in, and reinterprets it as an open exhibition space where visitors move freely and decide whether to observe or take part.</p><p>The route unfolds in two phases. The Awakening, a low, dense threshold lined with backlit phrases, slows the rhythm of the street before opening onto the Plaza: a space of crossed plywood ribs whose oversized arcades recall the world seen through a child's eyes. At its centre, a 16.5 × 9 m walkable LED floor becomes the game board, while the light shifts towards night and a soundtrack by Niño de Elche moves from flamenco to electronic. The arcades are clad in 3,567 recycled-plastic tiles, 3D-printed from drawings of plazas made by children in Spanish and Serbian schools. When the Expo closes, each tile is given to a visitor: the pavilion disappears, the children's gaze remains.</p>"
+},
+"t": "miniature/03_interior/56_spanish-pavilion-expo-2027-belgrade.webp?v=2147cc5f"
+},
+"interior/spanish-pavilion-expo-osaka-2025": {
+"f": [
+"foto/03_interior/57_spanish-pavilion-expo-osaka-2025/00_facade.webp?v=8fd551b9",
+"foto/03_interior/57_spanish-pavilion-expo-osaka-2025/01.webp?v=c1df7caf",
+"foto/03_interior/57_spanish-pavilion-expo-osaka-2025/02.webp?v=68f2f09a",
+"foto/03_interior/57_spanish-pavilion-expo-osaka-2025/03.webp?v=2593617a",
+"foto/03_interior/57_spanish-pavilion-expo-osaka-2025/04.webp?v=91cb5150"
+],
+"x": {
+"title": "Spanish Pavilion, Expo Osaka 2025",
+"place": "Osaka, Japan, 2025",
+"sub": "Expo & Pavilions",
+"tags": [],
+"meta": [
+[
+"Location",
+"Osaka, Japan"
+],
+[
+"Typology",
+"National Pavilion"
+]
+],
+"body": "<p>The Spanish Pavilion at Expo Osaka 2025 presents Spain's vision for ocean sustainability and maritime heritage through an immersive, multi-sensory environment. Organized around geological history, naval exploration, and the blue economy, the pavilion seamlessly combines advanced technologies, such as interactive LED tables, programmable water walls, and holographic displays, with sustainable materials, including recycled Mediterranean plastics used to recreate authentic Posidonia seagrass meadows.</p><p>The overall visitor experience guides guests through a narrative journey that merges past navigational milestones, like the first circumnavigation, with cutting-edge solutions in marine biotechnology, renewable energy, and sustainable tourism. By engaging the public in interactive challenges where their collective decisions directly shape the digital marine ecosystems, the pavilion fosters a deep, conscious commitment to global ocean preservation and a sustainable future for coming generations.</p>"
+},
+"t": "miniature/03_interior/57_spanish-pavilion-expo-osaka-2025.webp?v=3831ea79"
+},
+"interior/earlier-mona-lisa-exhibition": {
+"f": [
+"foto/03_interior/58_earlier-mona-lisa-exhibition/01.webp?v=4001bfa5",
+"foto/03_interior/58_earlier-mona-lisa-exhibition/02.webp?v=250d5bf3"
+],
+"x": {
+"title": "Earlier Mona Lisa Exhibition",
+"place": "Florence, Italy, 2019",
+"sub": "Museum & Exhibition",
+"tags": [],
+"meta": [
+[
+"Location",
+"Palazzo Bastogi, Florence, Italy"
+],
+[
+"Typology",
+"Exhibition"
+],
+[
+"Client",
+"The Mona Lisa Foundation"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>Designed for The Mona Lisa Foundation in Palazzo Bastogi, the exhibition marked the return of the \"Earlier Mona Lisa\" to Florence, the city where it was painted, five hundred years after the death of Leonardo da Vinci. It was also the first time the painting could be seen by the public in Europe.</p><p>The route is tablet-led and unfolds room by room, presenting the discovery of the painting together with the historical, scientific, mathematical and comparative evidence behind its attribution. At its heart, the painting sits in a custom-designed case with fluctuating light that reveals Leonardo's mastery of light and shadow. A dedicated Kids Tour opens the story to younger visitors, while tactile reproductions of both the Louvre \"Mona Lisa\" and the \"Earlier Mona Lisa\", developed with the Italian Union of the Blind and Partially Sighted and the University of Florence, accompany the audio tour and make the exhibition accessible to all.</p>"
+},
+"t": "miniature/03_interior/58_earlier-mona-lisa-exhibition.webp?v=b9c253ed"
 },
 "interior/lx-confidential": {
 "f": [],
@@ -3438,10 +3536,10 @@ window.ERFOTO = {
 },
 "lock": {
 "s": "ZCaHnih31SOtW0J9dHp7dw==",
-"i": "2wPuzyQDdTF9ahsW",
-"d": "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"
+"i": "4ZYGMlaaJ5FkOYcj",
+"d": "ApYqeENagZ6iurqqcFCqYICzcEyXeUp0sJpaMvFFDKtl7BrB1bqBi+7H7Q1AhJNaBfIaFiB/Ejhc96L7yWkGWmpCfYBnw4JkJHkQ279Jtio6+MBjv/bojpGFgyxSVf0z24tmZcn30htlcKiqS+VhNBkmgcJbyhDljFVa+qNXGftdYei3AC58G0ZeXWiUreYtJ5Jkd55SdXQo5Un0tMZzcZ+AIpwxqr9MIDXi4ivDrHzszQbUtWIia2YbfGk8OEwEW+ENZRenG0WAU5xwXAk6izJstUZEWS2Ngfev0X4NNgrgbW1vVPJhjvnSv/iu/aTc1G3Znn84SP/Afi01GhIXr/Idu1ubWGEQ59uQlIubmaVVsoNHsxux8ovAU5BtilqFHFidmtzb9KHxhiVCouDaz9pDoJYJd7urZy0T7QApxdAI+94Cm13PSoua3XWmvqDTzXLvzeP/3ubxIOOtnpAWmnLshWTkbST7R6R0hqNEZH6vAtNoBeQtSpsWgpxMe6EvuoSFKxkpK3p/Ewa/Jlco2cerJQt4xNQE6CJvFPEnC87Cwt/5Ph4R7gloNe7EgefE3FbiUWq/Td11xkKuhihwuPSVlOWo0CtEx6IGqZft+yTxBkpT+J/z/Fw32DIVWPW3uLMpKptYRg2Gi/zMmrFTjUm/RXIpgmgSFaMvNYiIHP7wYyqQZ/CU10jB6UnHZ9K1ccRUk4VpLLakymXi0IhQiEwlEIm6aeeLD+F1hppll2E5Y6K1VBfMqfBLTWxL2E22+WfHufV11DopupN1jiXppXqrrDnF0mE2e/tP13l5i9kNsGUiuHaB5cVh3uJ3S1fqq0TIMfX5oQSqttpxCMCSBQcfgalcxScve4VKuXMSf3939bB8ONiYfma3AJ0io34pz+vMwJIlRrYsbtbu6itXJ1zWk6IKllUE929K9NlkJNKHxcdgV0+l9oQ8xxBuTXNNk+pA/XixuCB+q3v6riVvuXr9uPPYkF5Dp9pKf888DEQI6LWzmkGOGMKfL7hLmtFsUwElxWYAHJEpfAt8vT7jcSvlvsZsEjLUwLSOvcQKZCWMxtyXzJLsiqINlXCy/AV5se29o4UFj0En/ee9Hc0yU/NfDUBYThO5HRJAQygNmM4M68uENk7c90BEegIagOh+LoyFhI4424CsXicW4tDOPSw0pEmQZg2NXd/yqk8yGrTLj7kTn7HCkCUpwZv7zwzvCol6zwBDiWlmpICPqZSAYtGF3Y6R+1XHmfILAiqnbJRZzuZGMPFOYmlAM8nr8P5P9NxB8UfXv3t2qGdqZjlQ7yM33KEgxXm55LJ7m5ZD0jzEgO2QxpYQkZe0HdswRNPDRX488HtFZsvXlFWPK6foRMfC/JBdbzy1ViMFPeo/FyYSYCgf+5DWNWaovaWKiFliyf9luSmag+d9NZQ48Mb3M98pcZHcyL3/YtoQ0Qz2Y2RjuP330ktaOlMUIKqhAToF7wxCEexMdCBCT8yoBA5jH26xMYKUW2gPncBsAdb1n/jkHpeMkFS7G0lHpQA+nj4dRo+V7LMHMrLfeDghmNL1JLxcHbW6Td/gNfvb+d8DDHwiPK9iXPWgZzg6h+Pc9Bq0dtdjoosqCau/jXAUiZS9KQyT44BjB51IPTtiQ1ELHI2aCoRVN8eIAIG2F7p7ZpZryYhLjE9Fh9BI2NDAmI7xfh0z0lHYBQrotH8Xwo/YAuwVZ+yT+S+MReDSf7KTp3kfoSR+3WNLxf7WuWrednhyePPFcy5WpQlaCZJbHZnYefpJztT2NQxbKNY9YSDgM5f5G6sTFt++RwiS0dtKwwOMhKAThOGioLh3u/W+Adch2bhD7MvfjV83YPsDa1kwUDqflJZjAPKo8y8wMGYFq4b3Hw3Vb/dPu51c+oAg5842KYcRE2GH69jZPfoUtAzeu+Gl56TO2bYuLeQ57NbUaVbylQuJR0CV3ESKQuVarkYvVRZE5Cp+O+ecgvQodMvc6+kvHO4vWw74bJ8BU/jE+Om/NqDSBXoWdbYm15JfykJVR6wMmxzAPVqMLQtGlcIVCJXUmaBXOfRYr3m9bbQZPRW5g5BiwICIclL5Z6zrA3BG92ZhKq4iN3x++kEDQRA+1XYyhGqVQHCKG+zAqptVKmRdF9xdgzUsflNfh2YQuVgIv9vfdc9RyDr3fC8XA6jS6Wnh+n/FF0qEF7UNQ7ZYMb+x7lwFfsplrJacogrYPEDovWOkbqGQNWUzWG+XEUiMsQk+RU/E/6HJS4LAdQrtCMRkj1U1gdT0OuthIB0wHxKKP/D2P7vm4wwh13+htNvLaoV5G0A0enWEuS57gvcMuXu0hhyq1iKboU2MmysJlZ1XFaqajjIbtN8C/iej4rVoClYhqND1TpFaIeFKl33V4SwwEZETsjYBBWpRV+Spfy8LRfUqmxhIuB18q8vv8M5zDHQlU2vIm9/OxPbigBr67/eJHZlSUWjGNfdsRIz1LzQ5QGU="
 },
-"t": "miniature/03_interior/57_lx-confidential__locked.webp?v=5536b006"
+"t": "miniature/03_interior/59_lx-confidential__locked.webp?v=5536b006"
 },
 "interior/flx-confidential": {
 "f": [],
@@ -3455,10 +3553,10 @@ window.ERFOTO = {
 },
 "lock": {
 "s": "ZCaHnih31SOtW0J9dHp7dw==",
-"i": "jTDuzQQ4q12Mm7Qo",
-"d": "U6E9WflgyB0sMWtg5OYE0zFV8toi38iVOfloRSVf4z227HOBd2esJWaFtRJ3UNm3YpDaXiPPB8KMcawCj7K4JzG0/Si5TKOnwA1jS3X4RHsqUXh+fhkZ4ti7W54A0neYzQzbwq51M9VchkSQOpMiAeQqnrvHukCommiIPMKzhHNodQz8yQnZ9gFnozgz9x2Q+fenUS8u+HehP+Il5NW6eJ0Lju5TFWXSSE4deQGdGtYa0KOFRatdgEDOSlrkWosxlcrl20eI7ZeQLiut0EzlaI6XxA8hphT2OXODuTMvr1gEGd4m4uxr0ZBks7XYXyRbYb6ktq7gd15RyNM5IoVq2VFpmHz+YHhF8lZjrTvQ1odvY65CMaDzpNH+pjJjVfJUaFuAGGSZKTV8eTQBM4/0c+bZNTiZL/8V6rvnXd+PK+YyiEhKaVoeVACj4yn9tSF3KoFoG+czBF+c4RFzxic3JtPyS8bzvVc2sVFtm+Ad91DgyQS/MoI6b5MH5LYD4q/6VOaq1sDx/DY/grRp2EvffS/16KGOrGKXqdAPhML+XmH+fxkOUmck3UeSHa0T58KugQJzXLUZg7QIJemAjK5xElZAwxbyoEDzJfRh3l8TPV7eREHl9BDTOkC9KjGwrUTQ/g4zpbhr3LJZiEnRNW082j+cy2gHo/iNvBMKOvXrKYkpAjtBmHGzIdPGNMGbDSo+QpLe9zKx4Xu/GSaYVl9cmfhC+47M1PtfI5d+QtDox+cPsFF217UaxwcI8X9AOIIqcIspdBqcm+mrtnGSyh8ABfC1RgNkONA4XZZCfODgikmo6l4wfLSgnxvFti8MM8D8+4Bq9GuRPV33dvzwgMEI2DRRg/diRoYE6B9SVEpWZXe+d0wtqfpweH49IsXCZ1R435ws3aCosjyHbDWrm0ACZ+ZlXXppfAJ8Pa+Hfgf8Shp1X330DkjaZWm8o+q0XG8srB+cLT7ih6+MPtvvUxru8XKTb+oqAE4JToyWDXHr9j95FWf77JXOlzSadyeBRScIitmlCYwbqii8MDHEhnD7bsOeV4MmI3ikRO1XTZ7GP1h6H1uO6OdNCn0db6/v6sqTjgQ51g62WWz5dqsS5LXgCKKVpKYTyw=="
+"i": "u5bsyXZqeJcTt+5F",
+"d": "kQtBQyAPZpKk8nI2iWu+AsU8jCw0uIH44CULZIgSidKsDtKpICVeK1eOFEq46nSVfy2Jdg/UujDTFEEw9m+i9Y/lu+VLz7Uu4ELxXxkA6P5j4zkUta807tKJ7GObGvCZ0s+vfumGtQ2qvo9WEqrxDLA0IxJcXqi/jiBK7yV2w4FjxlC7a2Pyq/DB6DK2hBLrZtvNLi0zSfgAM1TCwW8Z1jaPVbcO6RdnYddE2Mi86Y389VFqFGqY0r29Z4JEMULNRQJ58sDgV5Xe6muHpTCOQaYuHkp683jKHyWDptN67Dq2wZ1nZeoDF8RMxpjtuA7ahNAtqUeNKF7C7HFaSjkvGyTzuas6fnc+iUrMy3QaSeUqxnXoDDI+cR8Vt+lKz92UnXbamOS4mX4BZfHVfiuPvDTgL7PDt7utOCtP3luywr03MOPNVjnNfHoouD82kBzoL66MVTwtNWfeSewOZQGzdZtIpv8PnAfJx7ROAqZQ91Hzi7z28JXgQfY1D8D1P9saNWWethhLoxExmPdGOdPqZ+oxiOQIjo8HJEM1znHw03uaMVRRaFmIsa6pGNP05ElAapeiNtJRO9l6aEA5EhaozAU2mJcoAR9WrxTXDyFUr1CIQ/zGTnStCjPbkYIt7vhaxd10Ew0ah/t5X3jxVHRA/LLicu4VLxZSFd6s2Emff/9E64UIYfyUdEqEe7kjIAjyyclvWetWbto8k7jSKam4YPMNFG+gDwWh1NpYq+Qum0wAeBasKzJEU7GPLJdjXzPL8FaC0wo5zxsZfWUbcdkbGEfpbgPfj7Q+Sz7D2Y2zt9qn87VCEcTH8ALYCMnWmA3sgGDsE8oQ9t2KO3Jsf0RMz5R8uxtIpAvFS8/Fl0If3ZNqKIgHYWg1/vYTkRm4Tolb5F4/xMTrqEBaVJU80FsMUGRaHLeC1K8umBSTVBkBh1wPMuwdYS7b18FujPMBhNPnZPn7iX5D2isG0f+yRL43nkdvQB/IUVKyaWPWJP101Q5Yd1/vIaRfds7W3atSvMC/aslEk3n23D5KiQJSyurinFm6pNXSToRnn8apSiz/K2Lp0v5dhYQgAfeSBSEY+aANMwwA5WxBgrvrRL2qWJ8rvkerDphC8Q=="
 },
-"t": "miniature/03_interior/58_flx-confidential__locked.webp?v=a838a1a3"
+"t": "miniature/03_interior/60_flx-confidential__locked.webp?v=a838a1a3"
 },
 "interior/flex-confidential": {
 "f": [],
@@ -3472,108 +3570,10 @@ window.ERFOTO = {
 },
 "lock": {
 "s": "ZCaHnih31SOtW0J9dHp7dw==",
-"i": "i/bcKXqtmwucoGWU",
-"d": "GGK2fI4f6MBUIm9IR7PWRlm1Op9/A6fkedAhUO5kMupHtzAoEOxUo+ND11zOjrcejMnIxtDRiYCnQndUElQiB4PWwggn/ElGdC1wGELdg/zO4/YlU1fgeOPKO1FjhzCiqjK0cvJ3LzihBQCDpUw8He0c/aMLwecU1svanlYx5R/hqan2ffI6DLZDHi/gFQzsQiZ3wNYMQh/e3wlOY4U1wpXUrDGjGM0sqfibuMq7/i8FTzt0PUHqpT4Iv/YSiE5fpQHI/Pyx+u6PpSvz6tEMEs5wDBz3XwsKu8ZUS0IYMZCP+bk4khQqYDsWbo/nkTdP9h2MqssAgXJfSBw/fSQXV8QpUTOxXep35dySIn8IOoqZCjBQm0iC/qdvJ0361zY3Ku90rW2pUPm3CqtF9VGtvsuwkDZncrY7dDd+jqb43Scb7CJe9V1HgK7oWJBru/L231IwCUBW+HPPxj0N/YmiFo5q34nt4hMQ1EuXaIV1QNXp3H0DswHQBZ45utZBtxnpIK9Ct15zO9+vRcLcm83HAfdENG0o2c9Rh5rB/7vRnVoF8wmQoSUOZZs6qNB1F8YMRKnLIGb/KdWcHHi0XQBjD5qjNBI64LMgafA8xa1a+xtiUQVCMHZT/hW2qMc6KDfdov+eIeXv1jNdmI+CtindoYA7bUafg4GftUhcihrgH+djjcyCnamGLQnwwXY90HLT6djlCpyRrRwl2oWlzNIfC76Gsab8BwSrk0Kt5z+YNpkvIXD+fFSb8toXeUDyfdD0Xk42Uk9YNvA="
+"i": "uNLUCNhc2MjUcvMn",
+"d": "uI2FhUBUMHnvHNOXJcDnzII9GnEV+D85GPLBFM7R2KH7TBwu01FT2I2MDUdvsL1Cbox2Xzirb/T8X13cwYlK0Q4b5x+xMKtMOTWk0bYnKzHrTtb9hfFJNmUULpJuURlTwzWSK1idajQKnpElBz5T0HSkmVHvSsdThmPamguza4ptxccVPl1uP+1Wxg8qt6a/O6bH5kv2KsLz44qgum+94QXszQBuikBQNCHqpQS2Yzx0SodNDscF3tA5HN2ptCSXYNyUbjsI5vQ7XKc57rg3l6S6od+DbJgBXCqb1sXq+a5Yvg8q9lXw6KllcxdWTJLxIijYKeicWidzgHf3r9kANfL/pO8CC6VtjEDugyR3O1I642La6Ia7LLB4G0EXOZOdv7V5sxiwd7p5QDjc5P6kKTUOUHLjEeGuzRMSQh4E0eVG05L9vltS0Gs+CTNyqN4FmlBV9LUROUrFLIvnxYnLNAEwkwgdqkm08gZJag5tAFJ3ievH2MtYNb5PHNz6iYkih54DE/wbPVMDB1blLHmvFIuIEZSMNDQACcBjykjKNMsj3O6VgvSVIXDPukBxZh9hWCoEuqht3AJhYJLgX00QMyh9kItvME6eHrLbrW4C0czI4zzGQFu0943q2UBt7hHxLMmV2piPG17aecNkDVLyya5e4z/qn+Yoi6Y7KARavj19qIFgUylqrqVMo3mmS5zXV/o1Qo+uHm0HMnvMIuXf875qKSjD7oJghKqi2eeOPdTmxAJGBY7ygObkhNBxyqoNszugSaBdjv4="
 },
-"t": "miniature/03_interior/59_flex-confidential__locked.webp?v=090e5843"
-},
-"interior/presentedby-x-level-shoes": {
-"f": [
-{
-"v": "foto/03_interior/60_presentedby-x-level-shoes/00_video.mp4?v=0c18ef51",
-"p": "foto/03_interior/60_presentedby-x-level-shoes/00_video.poster.webp?v=d9764b3e"
-},
-"foto/03_interior/60_presentedby-x-level-shoes/01.webp?v=e61e4022",
-"foto/03_interior/60_presentedby-x-level-shoes/02.webp?v=d4f4abd6",
-"foto/03_interior/60_presentedby-x-level-shoes/03.webp?v=390814fc",
-"foto/03_interior/60_presentedby-x-level-shoes/04.webp?v=c2fc2286",
-"foto/03_interior/60_presentedby-x-level-shoes/05.webp?v=f3966ff5",
-"foto/03_interior/60_presentedby-x-level-shoes/06.webp?v=749bac93",
-"foto/03_interior/60_presentedby-x-level-shoes/07.webp?v=a0303aed",
-"foto/03_interior/60_presentedby-x-level-shoes/08.webp?v=d7731856",
-"foto/03_interior/60_presentedby-x-level-shoes/09.webp?v=c6346180",
-"foto/03_interior/60_presentedby-x-level-shoes/10.webp?v=a3c6544f"
-],
-"x": {
-"title": "PresentedBy X Level Shoes",
-"place": "Dubai, UAE, 2020",
-"sub": "Retail",
-"tags": [],
-"meta": [
-[
-"Location",
-"Level Shoes, The Dubai Mall, Dubai, UAE"
-],
-[
-"Typology",
-"Experiential Retail"
-],
-[
-"Area",
-"150 m²"
-],
-[
-"Client",
-"Presentedby"
-],
-[
-"Status",
-"Built"
-]
-],
-"body": "<p>Presentedby occupies the ground floor of Level Shoes at The Dubai Mall, the world's largest luxury footwear store. A double funnel-shaped entrance, clad in screens carrying projected imagery, draws visitors in and opens the immersive experience from the threshold.</p><p>Interactive projections on the floor respond to foot traffic, making the space more playful. The 3D-printed lattice walls, with their sinuous shapes, take their cue from the technologies and parametric tools that fashion brands now use to produce sneakers. As in every Presentedby store, the trainers are displayed diagonally, so that each collection can be read from several points of view. The walls also host programmable projections that can be switched on and off as needed.</p>"
-},
-"t": "miniature/03_interior/60_presentedby-x-level-shoes.webp?v=fa74b7c3"
-},
-"interior/presentedby-x-crep-protect": {
-"f": [
-"foto/03_interior/61_presentedby-x-crep-protect/01.webp?v=96fde1c3",
-"foto/03_interior/61_presentedby-x-crep-protect/02.webp?v=454242da",
-"foto/03_interior/61_presentedby-x-crep-protect/03.webp?v=494587ab",
-"foto/03_interior/61_presentedby-x-crep-protect/04.webp?v=9bba72b4",
-"foto/03_interior/61_presentedby-x-crep-protect/05.webp?v=dee5a711",
-"foto/03_interior/61_presentedby-x-crep-protect/06.webp?v=869a0952",
-"foto/03_interior/61_presentedby-x-crep-protect/07.webp?v=6900ec90",
-"foto/03_interior/61_presentedby-x-crep-protect/08.webp?v=565317f8",
-"foto/03_interior/61_presentedby-x-crep-protect/09.webp?v=ebbd46b6",
-"foto/03_interior/61_presentedby-x-crep-protect/10.webp?v=f7c045a1",
-"foto/03_interior/61_presentedby-x-crep-protect/11.webp?v=5b4d3093",
-"foto/03_interior/61_presentedby-x-crep-protect/12.webp?v=20939960"
-],
-"x": {
-"title": "PresentedBy X Crep Protect",
-"place": "London, UK, 2017",
-"sub": "Retail",
-"tags": [],
-"meta": [
-[
-"Location",
-"London, UK"
-],
-[
-"Typology",
-"Retail"
-],
-[
-"Area",
-"200 m²"
-],
-[
-"Client",
-"Crep Protect"
-],
-[
-"Status",
-"Built"
-],
-[
-"Award",
-"2A Continental Architectural Awards for Asia & Europe 2018 – Interior Architecture, First Place"
-]
-],
-"body": "<p>Commissioned by the sneaker care brand Crep Protect, the London store responds to the sneaker movement, where technology, fashion, sport, urban culture and design meet, and where sneakers have shaped hip-hop and street sports such as skateboarding. The space is organised in two areas.</p><p>The Presentedby store sells limited-edition, rare and exclusive collectables and draws on three elements of British urban culture: skate parks, which shape the floor; brick, laid diagonally to form undulating walls; and neon signs, recalled by the installation suspended from the ceiling. The sneakers sit on a wall of timber bricks above a soft grey platform, while 3D-mapping technology, recycled components and the care process itself express the brand's urban identity.</p><p>The Crep Protect area is a high-tech space for professional sneaker care, packaging and customisation. On the 'thrones', a seating landscape of timber cubes with three raised seats, customers receive the full care treatment. At the counter, one side is dedicated to customisation; the other hosts the 'sneaker laundry', where pairs are dropped off for cleaning and later collected from glazed lockers served by a conveyor belt. Above it all hangs the '3D mapping kick', a 2.6-metre-wide Air Max onto which animations project the most celebrated Nike Air Max models.</p>"
-},
-"t": "miniature/03_interior/61_presentedby-x-crep-protect.webp?v=44d206b2"
+"t": "miniature/03_interior/61_flex-confidential__locked.webp?v=090e5843"
 },
 "art/pure-plants": {
 "f": [
@@ -4098,13 +4098,20 @@ window.ERFOTO = {
 "interior/pinko-at-roma-fiumicino",
 "interior/la-manso",
 "interior/wow-concept-store",
+"interior/presentedby-x-crep-protect",
+"interior/presentedby-x-harvey-nichols-london",
+"interior/presentedby-x-le-bon-marche",
+"interior/presentedby-x-level-shoes",
 "interior/presentedby-x-doha-design-district",
 "interior/presentedby-x-riyadh",
+"interior/presentedby-x-abu-dhabi",
+"interior/crep-protect-x-level-shoes",
+"interior/crep-pop-up-store",
+"interior/24-kilates-the-vault",
+"interior/24-kilates-the-mine",
+"interior/24-kilates-the-clockwork",
 "interior/deportienda",
 "interior/bar-a-store",
-"interior/24-kilates-the-vault",
-"interior/24-kilates-the-clockwork",
-"interior/24-kilates-the-mine",
 "interior/la-monumental",
 "interior/ducati",
 "interior/jane-winestore",
@@ -4128,16 +4135,9 @@ window.ERFOTO = {
 "interior/spanish-pavilion-expo-2027-belgrade",
 "interior/spanish-pavilion-expo-osaka-2025",
 "interior/earlier-mona-lisa-exhibition",
-"interior/crep-pop-up-store",
-"interior/presentedby-x-abu-dhabi",
-"interior/presentedby-x-harvey-nichols-london",
-"interior/crep-protect-x-level-shoes",
-"interior/presentedby-x-le-bon-marche",
 "interior/lx-confidential",
 "interior/flx-confidential",
-"interior/flex-confidential",
-"interior/presentedby-x-level-shoes",
-"interior/presentedby-x-crep-protect"
+"interior/flex-confidential"
 ],
 "art": [
 "art/pure-plants",
