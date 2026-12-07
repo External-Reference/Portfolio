@@ -3479,12 +3479,16 @@ window.ERFOTO = {
 },
 "interior/presentedby-x-level-shoes": {
 "f": [
-"foto/03_interior/60_presentedby-x-level-shoes/01.webp?v=576b8391",
-"foto/03_interior/60_presentedby-x-level-shoes/02.webp?v=2e033961",
-"foto/03_interior/60_presentedby-x-level-shoes/03.webp?v=4ae53caa",
-"foto/03_interior/60_presentedby-x-level-shoes/04.webp?v=c0f49c5a",
-"foto/03_interior/60_presentedby-x-level-shoes/05.webp?v=4e8dd733",
-"foto/03_interior/60_presentedby-x-level-shoes/06.webp?v=6a6dc49e"
+"foto/03_interior/60_presentedby-x-level-shoes/01.webp?v=e61e4022",
+"foto/03_interior/60_presentedby-x-level-shoes/02.webp?v=d4f4abd6",
+"foto/03_interior/60_presentedby-x-level-shoes/03.webp?v=390814fc",
+"foto/03_interior/60_presentedby-x-level-shoes/04.webp?v=c2fc2286",
+"foto/03_interior/60_presentedby-x-level-shoes/05.webp?v=f3966ff5",
+"foto/03_interior/60_presentedby-x-level-shoes/06.webp?v=749bac93",
+"foto/03_interior/60_presentedby-x-level-shoes/07.webp?v=a0303aed",
+"foto/03_interior/60_presentedby-x-level-shoes/08.webp?v=d7731856",
+"foto/03_interior/60_presentedby-x-level-shoes/09.webp?v=c6346180",
+"foto/03_interior/60_presentedby-x-level-shoes/10.webp?v=a3c6544f"
 ],
 "x": {
 "title": "PresentedBy X Level Shoes",
@@ -3515,7 +3519,7 @@ window.ERFOTO = {
 ],
 "body": "<p>Presentedby occupies the ground floor of Level Shoes at The Dubai Mall, the world's largest luxury footwear store. A double funnel-shaped entrance, clad in screens carrying projected imagery, draws visitors in and opens the immersive experience from the threshold.</p><p>Interactive projections on the floor respond to foot traffic, making the space more playful. The 3D-printed lattice walls, with their sinuous shapes, take their cue from the technologies and parametric tools that fashion brands now use to produce sneakers. As in every Presentedby store, the trainers are displayed diagonally, so that each collection can be read from several points of view. The walls also host programmable projections that can be switched on and off as needed.</p>"
 },
-"t": "miniature/03_interior/60_presentedby-x-level-shoes.webp?v=62168488"
+"t": "miniature/03_interior/60_presentedby-x-level-shoes.webp?v=fa74b7c3"
 },
 "art/pure-plants": {
 "f": [
