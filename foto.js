@@ -1469,8 +1469,8 @@ window.ERFOTO = {
 "interior/ham-on-wheels": {
 "f": [
 "foto/03_interior/07_ham-on-wheels/01.webp?v=ee4e7d49",
-"foto/03_interior/07_ham-on-wheels/002.webp?v=8e9bd001",
 "foto/03_interior/07_ham-on-wheels/02.webp?v=eef5d0a7",
+"foto/03_interior/07_ham-on-wheels/002.webp?v=8e9bd001",
 "foto/03_interior/07_ham-on-wheels/03.webp?v=ceb742d6",
 "foto/03_interior/07_ham-on-wheels/046i.webp?v=d06676d6"
 ],
@@ -2064,8 +2064,8 @@ window.ERFOTO = {
 "v": "foto/03_interior/22_presentedby-x-doha-design-district/00_video.mp4?v=daadd5f8",
 "p": "foto/03_interior/22_presentedby-x-doha-design-district/00_video.poster.webp?v=e1bb381c"
 },
-"foto/03_interior/22_presentedby-x-doha-design-district/1.webp?v=fdc5e369",
 "foto/03_interior/22_presentedby-x-doha-design-district/01.webp?v=df7cc8e6",
+"foto/03_interior/22_presentedby-x-doha-design-district/1.webp?v=fdc5e369",
 "foto/03_interior/22_presentedby-x-doha-design-district/02.webp?v=e351f956",
 "foto/03_interior/22_presentedby-x-doha-design-district/2.webp?v=88954a9e",
 "foto/03_interior/22_presentedby-x-doha-design-district/03.webp?v=78924f52",
@@ -2105,7 +2105,7 @@ window.ERFOTO = {
 "foto/03_interior/22_presentedby-x-doha-design-district/construction/05.webp?v=444af556",
 "foto/03_interior/22_presentedby-x-doha-design-district/construction/06.webp?v=4e1ea11f"
 ],
-"t": "miniature/03_interior/22_presentedby-x-doha-design-district.webp?v=d59984ba"
+"t": "miniature/03_interior/22_presentedby-x-doha-design-district.webp?v=3e5ffee4"
 },
 "interior/presentedby-x-riyadh": {
 "f": [
@@ -3525,23 +3525,23 @@ window.ERFOTO = {
 },
 "t": "miniature/03_interior/60_presentedby-x-level-shoes.webp?v=fa74b7c3"
 },
-"interior/presentedby-london": {
+"interior/presentedby-x-crep-protect": {
 "f": [
-"foto/03_interior/61_presentedby-london/01.webp?v=96fde1c3",
-"foto/03_interior/61_presentedby-london/02.webp?v=454242da",
-"foto/03_interior/61_presentedby-london/03.webp?v=494587ab",
-"foto/03_interior/61_presentedby-london/04.webp?v=9bba72b4",
-"foto/03_interior/61_presentedby-london/05.webp?v=dee5a711",
-"foto/03_interior/61_presentedby-london/06.webp?v=869a0952",
-"foto/03_interior/61_presentedby-london/07.webp?v=6900ec90",
-"foto/03_interior/61_presentedby-london/08.webp?v=565317f8",
-"foto/03_interior/61_presentedby-london/09.webp?v=ebbd46b6",
-"foto/03_interior/61_presentedby-london/10.webp?v=f7c045a1",
-"foto/03_interior/61_presentedby-london/11.webp?v=5b4d3093",
-"foto/03_interior/61_presentedby-london/12.webp?v=20939960"
+"foto/03_interior/61_presentedby-x-crep-protect/01.webp?v=96fde1c3",
+"foto/03_interior/61_presentedby-x-crep-protect/02.webp?v=454242da",
+"foto/03_interior/61_presentedby-x-crep-protect/03.webp?v=494587ab",
+"foto/03_interior/61_presentedby-x-crep-protect/04.webp?v=9bba72b4",
+"foto/03_interior/61_presentedby-x-crep-protect/05.webp?v=dee5a711",
+"foto/03_interior/61_presentedby-x-crep-protect/06.webp?v=869a0952",
+"foto/03_interior/61_presentedby-x-crep-protect/07.webp?v=6900ec90",
+"foto/03_interior/61_presentedby-x-crep-protect/08.webp?v=565317f8",
+"foto/03_interior/61_presentedby-x-crep-protect/09.webp?v=ebbd46b6",
+"foto/03_interior/61_presentedby-x-crep-protect/10.webp?v=f7c045a1",
+"foto/03_interior/61_presentedby-x-crep-protect/11.webp?v=5b4d3093",
+"foto/03_interior/61_presentedby-x-crep-protect/12.webp?v=20939960"
 ],
 "x": {
-"title": "PresentedBy London",
+"title": "PresentedBy X Crep Protect",
 "place": "London, UK, 2017",
 "sub": "Retail",
 "tags": [],
@@ -3552,7 +3552,7 @@ window.ERFOTO = {
 ],
 [
 "Typology",
-"Experiential Retail"
+"Retail"
 ],
 [
 "Area",
@@ -3560,16 +3560,20 @@ window.ERFOTO = {
 ],
 [
 "Client",
-"Presentedby"
+"Crep Protect"
 ],
 [
 "Status",
 "Built"
+],
+[
+"Award",
+"2A Continental Architectural Awards for Asia & Europe 2018 – Interior Architecture, First Place"
 ]
 ],
-"body": "<p>The Presentedby London store is a hub for sneaker culture, where technology, fashion, sport and urban design meet. It is organised in two areas: the Presentedby sneaker store and a professional sneaker care space.</p><p>The sneaker store presents exclusive collectibles in a setting inspired by British urban culture: a skate-park floor, undulating walls of timber blocks, neon-like ceiling lights and displays that combine 3D-mapping technology with recycled materials.</p><p>The second area is dedicated to sneaker care, customisation and packaging. Customers sit on the ‘thrones’ for the premium cleaning service and use the counter to drop off and collect their pairs. At its centre is the ‘3D mapping kick’, a 2.6-metre-wide Air Max onto which iconic Nike models are projected.</p>"
+"body": "<p>Commissioned by the sneaker care brand Crep Protect, the London store responds to the sneaker movement, where technology, fashion, sport, urban culture and design meet, and where sneakers have shaped hip-hop and street sports such as skateboarding. The space is organised in two areas.</p><p>The Presentedby store sells limited-edition, rare and exclusive collectables and draws on three elements of British urban culture: skate parks, which shape the floor; brick, laid diagonally to form undulating walls; and neon signs, recalled by the installation suspended from the ceiling. The sneakers sit on a wall of timber bricks above a soft grey platform, while 3D-mapping technology, recycled components and the care process itself express the brand's urban identity.</p><p>The Crep Protect area is a high-tech space for professional sneaker care, packaging and customisation. On the 'thrones', a seating landscape of timber cubes with three raised seats, customers receive the full care treatment. At the counter, one side is dedicated to customisation; the other hosts the 'sneaker laundry', where pairs are dropped off for cleaning and later collected from glazed lockers served by a conveyor belt. Above it all hangs the '3D mapping kick', a 2.6-metre-wide Air Max onto which animations project the most celebrated Nike Air Max models.</p>"
 },
-"t": "miniature/03_interior/61_presentedby-london.webp?v=44d206b2"
+"t": "miniature/03_interior/61_presentedby-x-crep-protect.webp?v=44d206b2"
 },
 "art/pure-plants": {
 "f": [
@@ -4133,7 +4137,7 @@ window.ERFOTO = {
 "interior/flx-confidential",
 "interior/flex-confidential",
 "interior/presentedby-x-level-shoes",
-"interior/presentedby-london"
+"interior/presentedby-x-crep-protect"
 ],
 "art": [
 "art/pure-plants",
