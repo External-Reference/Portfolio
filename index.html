@@ -836,9 +836,10 @@ function __erMain() {
     const homeLabel = s.kind === 'cover' && heroList() ? 'Portfolio' : '';
     const ms = document.querySelector('.mob-sub'); if (ms) ms.innerHTML = 'Portfolio<br>' + esc(SUB);
     const item = s.kind === 'cover' ? SUB : (s.item || '');
-    document.getElementById('nowSection').textContent = homeLabel || sec;
-    document.getElementById('nowItem').textContent = item;
-    document.getElementById('nowCount').textContent = s.of > 1 ? `${s.n} / ${s.of}` : '';
+    // sotto il logo resta sempre "Portfolio / Practice & Selected Works" (o il titolo della selezione)
+    document.getElementById('nowSection').textContent = 'Portfolio';
+    document.getElementById('nowItem').textContent = SUB;
+    document.getElementById('nowCount').textContent = '';
     document.getElementById('barWhere').innerHTML = s.kind === 'cover' ? '<b>External Reference</b> — ' + esc(SUB) : `${esc(sec)} — <b>${esc(item)}</b>`;
     document.getElementById('barCount').textContent = counterOf(s);
     document.getElementById('prev').disabled = i === 0;
