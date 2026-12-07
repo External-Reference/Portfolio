@@ -3525,6 +3525,52 @@ window.ERFOTO = {
 },
 "t": "miniature/03_interior/60_presentedby-x-level-shoes.webp?v=fa74b7c3"
 },
+"interior/presentedby-london": {
+"f": [
+"foto/03_interior/61_presentedby-london/01.webp?v=96fde1c3",
+"foto/03_interior/61_presentedby-london/02.webp?v=454242da",
+"foto/03_interior/61_presentedby-london/03.webp?v=494587ab",
+"foto/03_interior/61_presentedby-london/04.webp?v=9bba72b4",
+"foto/03_interior/61_presentedby-london/05.webp?v=dee5a711",
+"foto/03_interior/61_presentedby-london/06.webp?v=869a0952",
+"foto/03_interior/61_presentedby-london/07.webp?v=6900ec90",
+"foto/03_interior/61_presentedby-london/08.webp?v=565317f8",
+"foto/03_interior/61_presentedby-london/09.webp?v=ebbd46b6",
+"foto/03_interior/61_presentedby-london/10.webp?v=f7c045a1",
+"foto/03_interior/61_presentedby-london/11.webp?v=5b4d3093",
+"foto/03_interior/61_presentedby-london/12.webp?v=20939960"
+],
+"x": {
+"title": "PresentedBy London",
+"place": "London, UK, 2017",
+"sub": "Retail",
+"tags": [],
+"meta": [
+[
+"Location",
+"London, UK"
+],
+[
+"Typology",
+"Experiential Retail"
+],
+[
+"Area",
+"200 m²"
+],
+[
+"Client",
+"Presentedby"
+],
+[
+"Status",
+"Built"
+]
+],
+"body": "<p>The Presentedby London store is a hub for sneaker culture, where technology, fashion, sport and urban design meet. It is organised in two areas: the Presentedby sneaker store and a professional sneaker care space.</p><p>The sneaker store presents exclusive collectibles in a setting inspired by British urban culture: a skate-park floor, undulating walls of timber blocks, neon-like ceiling lights and displays that combine 3D-mapping technology with recycled materials.</p><p>The second area is dedicated to sneaker care, customisation and packaging. Customers sit on the ‘thrones’ for the premium cleaning service and use the counter to drop off and collect their pairs. At its centre is the ‘3D mapping kick’, a 2.6-metre-wide Air Max onto which iconic Nike models are projected.</p>"
+},
+"t": "miniature/03_interior/61_presentedby-london.webp?v=44d206b2"
+},
 "art/pure-plants": {
 "f": [
 "foto/04_art/01_pure-plants/01.webp?v=4a0f9d24",
@@ -4086,7 +4132,8 @@ window.ERFOTO = {
 "interior/lx-confidential",
 "interior/flx-confidential",
 "interior/flex-confidential",
-"interior/presentedby-x-level-shoes"
+"interior/presentedby-x-level-shoes",
+"interior/presentedby-london"
 ],
 "art": [
 "art/pure-plants",
