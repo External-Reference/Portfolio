@@ -257,6 +257,14 @@ img { display: block; }
 .now, .side-foot { border-color: #DDD8CF; }
 .logos .fig img { filter: brightness(1.075); mix-blend-mode: multiply; }
 @media (max-width: 899px) { .mob-head { background: #F4F2ED; } }
+/* panoramica: 4 foto per riga (3 sui portatili), con luogo e anno */
+.ov-card > .ov-place { color: var(--grey); font-size: 1.2rem; margin-top: .3rem; }
+@media (min-width: 900px) {
+  .ov-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4rem 2.4rem; }
+  .ov-card > span:not(.ov-place) { font-size: 1.5rem; margin-top: 1.2rem; }
+  .ov-card > .ov-place { font-size: 1.3rem; }
+}
+@media (min-width: 1500px) { .ov-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 /* respiro: titolo vicino alla linea, menu piu in basso */
 @media (min-width: 900px) { .now { display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: .5rem; } .now-count:empty { display: none; } .side-nav { padding-top: 2.8rem; } }
 
@@ -618,7 +626,7 @@ function __erTransform2(F, E, S, T) {
     const sec = s.entity && SECOF(s.entity);
     if ((s.kind === 'intro' || s.kind === 'image') && secs[sec]) continue;
     if (s.kind === 'overview' && secs[s.id]) {
-      s.projects = secs[s.id].list.map(o => { let k = null; if (o.p.t) { k = o.ent + '#t'; E[k] = o.p.t; } return { t: o.x.title, img: k, go: o.ent + '/1', sub: o.sub, locked: !!o.p.lock }; });
+      s.projects = secs[s.id].list.map(o => { let k = null; if (o.p.t) { k = o.ent + '#t'; E[k] = o.p.t; } return { t: o.x.title, img: k, go: o.ent + '/1', sub: o.sub, locked: !!o.p.lock, place: o.p.lock ? '' : (o.x.place || '').replace(/^Undisclosed(, )?/, '') }; });
       out.push(s, ...projectSlides(s.id));
       continue;
     }
@@ -750,7 +758,7 @@ function __erMain() {
         let html = `<div class="slide"><div class="ov"><h2 class="h">${esc(s.item)}</h2>`, cur = null, open = false;
         s.projects.forEach(p => {
           if (p.sub !== cur) { if (open) html += '</div>'; if (p.sub && p.sub !== s.item) { const n = s.projects.filter(x => x.sub === p.sub).length; html += `<div class="ov-sub"><span>${esc(p.sub)}</span><span class="ov-n">${n} ${n === 1 ? 'project' : 'projects'}</span></div>`; } html += '<div class="ov-grid">'; open = true; cur = p.sub; }
-          html += `<button class="ov-card${p.locked ? ' is-locked' : ''}" type="button" data-go="${p.go}" data-cursor="${p.locked ? 'Private' : 'Open'}"><div class="box">${im(p.img, p.t)}${p.locked ? '<span class="lk-badge">' + ER_LOCK_SVG + 'Confidential</span>' : ''}</div><span>${esc(p.t)}</span></button>`;
+          html += `<button class="ov-card${p.locked ? ' is-locked' : ''}" type="button" data-go="${p.go}" data-cursor="${p.locked ? 'Private' : 'Open'}"><div class="box">${im(p.img, p.t)}${p.locked ? '<span class="lk-badge">' + ER_LOCK_SVG + 'Confidential</span>' : ''}</div><span>${esc(p.t)}</span>${p.place ? `<span class="ov-place">${esc(p.place)}</span>` : ''}</button>`;
         });
         return html + (open ? '</div>' : '') + '</div></div>';
       }
