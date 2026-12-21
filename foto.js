@@ -1227,8 +1227,8 @@ window.ERFOTO = {
 "foto/03_interior/02_alkimia/02.webp?v=d253546f",
 "foto/03_interior/02_alkimia/03.webp?v=a00ae0ea",
 "foto/03_interior/02_alkimia/04.webp?v=76707a7a",
-"foto/03_interior/02_alkimia/05.webp?v=079f2ae7",
 "foto/03_interior/02_alkimia/5.webp?v=e6098661",
+"foto/03_interior/02_alkimia/05.webp?v=079f2ae7",
 "foto/03_interior/02_alkimia/06.webp?v=dbe3d55c",
 "foto/03_interior/02_alkimia/07.webp?v=321c930c",
 "foto/03_interior/02_alkimia/08.webp?v=11ab177f"
@@ -4069,6 +4069,21 @@ window.ERFOTO = {
 ],
 "studio/press": [
 "foto/01_studio/10_press/01.webp?v=f63f37fb"
+],
+"erlab/intro": [
+"foto/05_erlab/01_intro/01.webp?v=49d08d4e"
+],
+"erlab/generative-ai": [
+"foto/05_erlab/02_generative-ai/01.webp?v=a1dbadb4"
+],
+"erlab/data-driven-design": [
+"foto/05_erlab/03_data-driven-design/01.webp?v=79e70eae"
+],
+"erlab/novel-construction-technologies": [
+"foto/05_erlab/04_novel-construction-technologies/01.webp?v=443ba95d"
+],
+"erlab/building-sustainability": [
+"foto/05_erlab/05_building-sustainability/01.webp?v=26f4d0bf"
 ]
 },
 "sec": {
