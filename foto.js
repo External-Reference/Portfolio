@@ -1285,7 +1285,21 @@ window.ERFOTO = {
 "foto/03_interior/02_alkimia/construction/23.webp?v=cf780e80",
 "foto/03_interior/02_alkimia/construction/24.webp?v=dd321732",
 "foto/03_interior/02_alkimia/construction/25.webp?v=bd2aa2e3",
-"foto/03_interior/02_alkimia/construction/26.webp?v=29d015cd"
+"foto/03_interior/02_alkimia/construction/26.webp?v=29d015cd",
+"foto/03_interior/02_alkimia/construction/27.webp?v=2ca714e5",
+"foto/03_interior/02_alkimia/construction/28.webp?v=1de573cf",
+"foto/03_interior/02_alkimia/construction/29.webp?v=260fdde5",
+"foto/03_interior/02_alkimia/construction/30.webp?v=a0aecbab",
+"foto/03_interior/02_alkimia/construction/31.webp?v=6ec80271",
+"foto/03_interior/02_alkimia/construction/32.webp?v=2d64dc21",
+"foto/03_interior/02_alkimia/construction/33.webp?v=f41a337b",
+"foto/03_interior/02_alkimia/construction/34.webp?v=bf9f55df",
+"foto/03_interior/02_alkimia/construction/35.webp?v=85ba39ba",
+"foto/03_interior/02_alkimia/construction/36.webp?v=37a314a6",
+"foto/03_interior/02_alkimia/construction/37.webp?v=9f0c450a",
+"foto/03_interior/02_alkimia/construction/38.webp?v=93f0a8fa",
+"foto/03_interior/02_alkimia/construction/39.webp?v=7a254256",
+"foto/03_interior/02_alkimia/construction/40.webp?v=4e8b88fb"
 ],
 "t": "miniature/03_interior/02_alkimia.webp?v=b75075f5"
 },
