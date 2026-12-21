@@ -7,6 +7,7 @@ Le foto del sito sono nella cartella "foto", una cartella per progetto:
   foto/02_urban/...   Urban & Architecture
   foto/03_interior/.. Interior
   foto/04_art/...     Art & Collectible Design
+  foto/05_erlab/...   le immagini delle pagine External Research Lab (una foto per pagina, 01.webp)
 
 AGGIUNGERE O SOSTITUIRE UNA FOTO
 1. Su GitHub apri la cartella del progetto (es. foto/03_interior/02_alkimia).

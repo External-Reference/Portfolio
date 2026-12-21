@@ -15,7 +15,7 @@ MAX_SIDE, THUMB_W = 3000, 800
 EXT = {'.jpg', '.jpeg', '.png', '.tif', '.tiff', '.webp', '.bmp', '.gif'}
 VID = {'.mp4', '.webm'}            # video pronti per il web
 VID_RAW = {'.mov', '.m4v', '.avi'}  # convertiti in .mp4 se ffmpeg è disponibile
-SEC = {'00_home': 'home', '01_studio': 'studio', '02_urban': 'urban', '03_interior': 'interior', '04_art': 'art'}
+SEC = {'00_home': 'home', '01_studio': 'studio', '02_urban': 'urban', '03_interior': 'interior', '04_art': 'art', '05_erlab': 'erlab'}
 os.chdir(ROOT)
 
 natkey = lambda s: [int(t) if t.isdigit() else t.lower() for t in re.split(r'(\d+)', s)]
@@ -184,7 +184,7 @@ for secdir in sorted(os.listdir(FOTO), key=natkey):
         if not os.path.isdir(folder):
             continue
         entity = sec + '/' + re.sub(r'^\d+[_-]', '', pdir)
-        if sec == 'studio':
+        if sec in ('studio', 'erlab'):
             lst = [url(os.path.join(folder, f)) for f in photos(folder)]
             data['s'][entity] = lst
             continue
