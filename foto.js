@@ -1175,13 +1175,8 @@ window.ERFOTO = {
 "foto/03_interior/01_restaurant-confidential/05.webp?v=a62ac80e",
 "foto/03_interior/01_restaurant-confidential/06.webp?v=9fb67df2",
 "foto/03_interior/01_restaurant-confidential/07.webp?v=9dac1a66",
-"foto/03_interior/01_restaurant-confidential/08.webp?v=f4af8ef5",
-"foto/03_interior/01_restaurant-confidential/09.webp?v=c6d26475",
-"foto/03_interior/01_restaurant-confidential/10.webp?v=d7eacbb3",
-"foto/03_interior/01_restaurant-confidential/11.webp?v=e77ce53b",
-"foto/03_interior/01_restaurant-confidential/12.webp?v=b1c0ccc2",
-"foto/03_interior/01_restaurant-confidential/13.webp?v=e5cbcdda",
-"foto/03_interior/01_restaurant-confidential/14.webp?v=3e01d089"
+"foto/03_interior/01_restaurant-confidential/08.webp?v=b1c0ccc2",
+"foto/03_interior/01_restaurant-confidential/09.webp?v=e5cbcdda"
 ],
 "x": {
 "title": "Restaurant - Confidential",
@@ -1217,8 +1212,7 @@ window.ERFOTO = {
 "foto/03_interior/01_restaurant-confidential/construction/06.webp?v=12699e7b",
 "foto/03_interior/01_restaurant-confidential/construction/07.webp?v=5914662c",
 "foto/03_interior/01_restaurant-confidential/construction/08.webp?v=814d16dd",
-"foto/03_interior/01_restaurant-confidential/construction/09.webp?v=4e08fe4a",
-"foto/03_interior/01_restaurant-confidential/construction/10.webp?v=6148f7c5"
+"foto/03_interior/01_restaurant-confidential/construction/09.webp?v=6148f7c5"
 ],
 "t": "miniature/03_interior/01_restaurant-confidential.webp?v=4ef9356b"
 },
