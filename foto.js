@@ -1227,8 +1227,11 @@ window.ERFOTO = {
 "foto/03_interior/02_alkimia/02.webp?v=d253546f",
 "foto/03_interior/02_alkimia/03.webp?v=a00ae0ea",
 "foto/03_interior/02_alkimia/04.webp?v=76707a7a",
+"foto/03_interior/02_alkimia/05.webp?v=079f2ae7",
 "foto/03_interior/02_alkimia/5.webp?v=e6098661",
-"foto/03_interior/02_alkimia/05.webp?v=079f2ae7"
+"foto/03_interior/02_alkimia/06.webp?v=dbe3d55c",
+"foto/03_interior/02_alkimia/07.webp?v=321c930c",
+"foto/03_interior/02_alkimia/08.webp?v=11ab177f"
 ],
 "x": {
 "title": "Alkimia",
